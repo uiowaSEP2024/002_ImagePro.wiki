@@ -1,6 +1,6 @@
 # 02-01-2024 Sprint Planning/Working Meeting (Two sessions)
 
-Members: Zach, Audrey, Michal
+Members: Zach, Audrey, Michal, Ivan
 
 Topics:
 - Discussed user story and pull request templates, made some modifications, merged
