@@ -7,18 +7,19 @@ this is in draft phase...will make it look nicer once we've covered all topics
 - branches:
 - PRs:
 
-ALL Commits must follow this template 
+ALL Commits must follow this template:
+```
 Prefix: Commit Stub
 
 Commit message
+```
 
-
-BUG:    - Fix for runtime crash or incorrect result
-COMP:   - Compiler error or warning fix
-DOC:    - Documentation change
-ENH:    - Improvement on current functionality
-PERF:   - Performance improvement
-STYLE:  - No logic impact (indentation, comments)
-WIP:    - Work In Progress not ready for merge
-RM:     - Removing files/ dead code
-ADD:    - Adding New functionality
+* BUG:    - Fix for runtime crash or incorrect result
+* COMP:   - Compiler error or warning fix
+* DOC:    - Documentation change
+* ENH:    - Improvement on current functionality
+* PERF:   - Performance improvement
+* STYLE:  - No logic impact (indentation, comments)
+* WIP:    - Work In Progress not ready for merge
+* RM:     - Removing files/ dead code
+* ADD:    - Adding New functionality
