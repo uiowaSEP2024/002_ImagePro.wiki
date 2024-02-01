@@ -1,3 +1,20 @@
+# 02-01-2024 Sprint Planning/Working Meeting (Two sessions)
+
+Members: Zach, Audrey, Michal
+
+Topics:
+- Discussed user story and pull request templates, made some modifications, merged
+- Made sure everybody was able to install and run the old job-monitoring-app project
+- Integrated job-monitoring-app into our github
+- 
+
+TODO:
+- Create Docker pipeline for jobs (Michal)
+- Create Pyorthank scripts (Ivan)
+- Understand job-monitoring-app, what are the 'jobs', how are the input into the system, etc.. (Zach, Audrey)
+- Fill out issues on Github for moving forward
+
+
 # 01-31-2024 Sprint Planning/Discussion
 
 Members: Zach, Ivan, Michal
