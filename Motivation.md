@@ -1,1 +1,0 @@
-This file describes the background and motivation behind the project
