@@ -3,7 +3,7 @@ this is in draft phase...will make it look nicer once we've covered all topics
 **Code Reviews:** 1 review required for sprint 1, will dicuss this further when more code is developed
 
 **Naming conventions:**
-- issues:
+- issues: The name is a short descriptive name. The description must follow the "As a ___, so that ___, I want ___" format
 - branches:
 - PRs:
 
