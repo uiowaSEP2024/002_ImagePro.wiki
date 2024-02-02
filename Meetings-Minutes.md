@@ -12,7 +12,7 @@ Topics:
 
 TODO:
 - Create Docker pipeline for jobs (Michal)
-- Set up AWS for team (Ivan)
+- Set up AWS for team (Ivan, Michal)
 - Understand job-monitoring-app, what are the 'jobs', how are the input into the system, etc.. (Zach, Audrey)
 - Fill out issues on Github for moving forward (Team)
 - Improve Wiki with standards (Team)
