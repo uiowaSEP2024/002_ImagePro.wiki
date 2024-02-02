@@ -36,3 +36,47 @@ TODO:
 - Fully run the job-monitoring-app and contact their development team member
 - Set up AWS
 - Integrate job-monitoring-app repo with ours
+
+# 01-29-2024 Scrum
+
+Members: Zach, Ivan, Michal, Audrey
+
+Topics:
+- discussed job-monitoring-app repo and how we will be doing DevSecOps and enchancing their application.
+- AWS, Docker, firewalls
+- Delved more into what docker will be used for
+
+
+TODO:
+- Continue our book report research
+- brainstorm user stories
+- AWS
+
+# 01-25-2024 Project Discussion (First team meeting)
+
+Members: Zach, Ivan, Michal, Audrey
+
+Topics:
+- discussed our project pitch for the company
+- Ivan and Michal gave high level overview of what our project is
+- Came up with a solid full technical stack
+- discussed the use of AWS and Docker
+
+
+TODO:
+- Continue our book report research
+- brainstorm user stories
+- AWS
+
+# 01-24-2024 Project Pitch with Prof. Johnson
+
+Members: Zach, Ivan, Michal, Audrey
+
+Topics:
+- discussed our project pitch for the company
+- learned of a python api project that we could potentially use for our project
+
+
+TODO:
+- set up times to meet
+- project pitch for class
