@@ -5,14 +5,18 @@ Members: Zach, Audrey, Michal, Ivan
 Topics:
 - Discussed user story and pull request templates, made some modifications, merged
 - Made sure everybody was able to install and run the old job-monitoring-app project
-- Integrated job-monitoring-app into our github
-- 
+- Adding job-monitoring-app to our github repo
+- Investigating job-monitoring-app, need to better understand how each part works and what the capabilities are
+- Setting up AWS for our team
+- Creating issues and path forward
 
 TODO:
 - Create Docker pipeline for jobs (Michal)
-- Create Pyorthank scripts (Ivan)
+- Set up AWS for team (Ivan)
 - Understand job-monitoring-app, what are the 'jobs', how are the input into the system, etc.. (Zach, Audrey)
-- Fill out issues on Github for moving forward
+- Fill out issues on Github for moving forward (Team)
+- Improve Wiki with standards (Team)
+- Integrate job-monitoring-repo (Zach, Ivan)
 
 
 # 01-31-2024 Sprint Planning/Discussion
