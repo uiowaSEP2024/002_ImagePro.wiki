@@ -1,8 +1,11 @@
 this is in draft phase...will make it look nicer once we've covered all topics
 
-**Code Reviews:** 1 review required for sprint 1, will dicuss this further when more code is developed
+## **Code Reviews:** 
+1 review required for sprint 1, will dicuss this further when more code is developed
 
-**Python Files:**
+***
+
+## **Python Files:**
 - use typing
 ```
 def greeting(name: str) -> str:
@@ -14,10 +17,12 @@ def function(a, b):
     """Do X and return a list."""
 ```
 
-**Naming conventions:**
+## **Naming conventions:**
 - issues: The name is a short descriptive name. The description must follow the "As a ___, so that ___, I want ___" format
 - branches:
 - PRs:
+
+***
 
 ALL Commits must follow this template:
 ```
@@ -35,3 +40,22 @@ Commit message
 * WIP:    - Work In Progress not ready for merge
 * RM:     - Removing files/ dead code
 * ADD:    - Adding New functionality
+
+***
+
+
+## **Issue Creation** 
+
+* Issues must be created With a template
+
+* Issues must be assigned to a milestone and Project
+
+* Issues must have labels 
+
+* Issues must be assigned to a developer
+
+## **Issue Completion ** 
+
+* On Completion of the Issue the developer must close the issue
+
+* On Completion of the Issue the project information must be updated
