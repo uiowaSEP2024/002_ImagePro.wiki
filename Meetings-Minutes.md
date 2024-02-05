@@ -1,3 +1,19 @@
+# 02-05-2024 Stand-up
+
+Members: Zach, Audrey, Michal, Ivan
+
+- Weekend was busy for everyone, emphasizing pair programming this week to make sure we get some deliverables done
+- Michal making progress on the example medical imaging product pipeline
+- Get Amazon CLI installed on everyones devices this week
+- Updating rule sets on Github: requires status checks, deployments to succeed for merging to main
+
+
+Goals:
+- Set up sonar or other static analysis tool
+- Understanding the job workflows on job-monitoring-app and how those are set up
+- Deploy job-monitoring-app to AWS by sprint end
+
+
 # 02-01-2024 Sprint Planning/Working Meeting (Two sessions)
 
 Members: Zach, Audrey, Michal, Ivan
