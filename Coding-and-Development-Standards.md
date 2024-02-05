@@ -19,8 +19,10 @@ def function(a, b):
 
 ## **Naming conventions:**
 - issues: The name is a short descriptive name. The description must follow the "As a ___, so that ___, I want ___" format
-- branches:
-- PRs:
+- branches: Branch names should reflect the feature, bug, or task they're associated with, often including a type prefix and a short descriptor. Including an issue or task ID (if your project uses a tracker) can also be helpful for traceability.
+
+
+- PRs: Pull request titles should summarize the changes made, providing clear insight into what will be achieved by merging the PR. It's helpful to start with a type prefix, similar to branch naming, followed by a brief description of the change. Including the issue or task ID in the PR title can also enhance traceability and context.
 
 ***
 
