@@ -6,6 +6,6 @@ Welcome to the 002_ImagePro wiki!
 
 **Meeting Schedule**  
 
-Stand ups: MWF 11:00 AM
+Stand ups: Monday, Wednesday, Friday 11:00 AM
 
 Open Working meeting: Thursday 1230 PM
