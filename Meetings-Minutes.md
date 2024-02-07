@@ -1,3 +1,28 @@
+# 02-07-2024 Stand-up
+
+Members: Zach, Audrey, Michal, Ivan   ~40 min
+
+
+- Discussing PR for medical imaging creation tool
+  - This will be used to simulate interactions between hospitals and medical imaging companies 
+- Sonarcloud static analysis will get set up when we get permissions from Curt
+- Have multiple stand alone apps with different dependency files, we need a development env that contains all req files and the app contains links to each file.
+- Need to investigate the app more and figure out how to run mockscript
+
+
+
+Goals:
+- Get burndown chart tool set up (Zach)
+- Deploy job-mon-tool to AWS (Team)
+- Manage different dependency files (Ivan)
+- set up sonarcloud (Audrey)
+- Create testing plans and wrap-up for sprint 1
+
+
+
+
+
+
 # 02-05-2024 Stand-up
 
 Members: Zach, Audrey, Michal, Ivan
