@@ -11,8 +11,9 @@ Goals:
 - Get burndown chart tool set up (Zach)
 - Deploy job-mon-tool to AWS (Team)
 - Manage different dependency files (Ivan)
-- set up sonarcloud (Audrey)
+- set up sonarcloud (blocked at the moment) (Audrey)
 - look into creating artifacts for test coverage (Audrey)
+- finish research on frontend (Audrey)
 - Create testing plans and wrap-up for sprint 1
 
 # 02-07-2024 Stand-up
