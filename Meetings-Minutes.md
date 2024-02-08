@@ -1,3 +1,20 @@
+# 02-07-2024 Working Meeting
+
+Members: Zach, Audrey, Michal, Ivan   ~2 hours
+
+- Demonstrated mock script for creating jobs 
+- Set up Ivan with correct permissions in AWS 
+- Got ruff set up as pre-commit hook 
+- Went through all of our issues and filled out correct fields and close what needed to be closed
+
+Goals:
+- Get burndown chart tool set up (Zach)
+- Deploy job-mon-tool to AWS (Team)
+- Manage different dependency files (Ivan)
+- set up sonarcloud (Audrey)
+- look into creating artifacts for test coverage (Audrey)
+- Create testing plans and wrap-up for sprint 1
+
 # 02-07-2024 Stand-up
 
 Members: Zach, Audrey, Michal, Ivan   ~40 min
