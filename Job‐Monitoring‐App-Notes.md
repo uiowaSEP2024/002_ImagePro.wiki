@@ -20,7 +20,7 @@ trackerapi/trackerapi/api.py:
   This object that contains the original TrackerAPI object and the provider_job_id. This object as
   well as the TrackerAPI object can both call sendEvent() which creates an event in the db and returns a TrackerEventAPI object, which does not seem to have a use that I can tell.
 
-## Backend
+## Backend Research [link to issue](https://github.com/uiowaSEP2024/002_ImagePro/issues/19)
 
 The backend is expecting the request to have a header named "x-api-key" with the api key as its value. The api key is then pulled from the header.
 
