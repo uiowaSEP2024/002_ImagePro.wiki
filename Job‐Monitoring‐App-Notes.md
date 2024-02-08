@@ -47,6 +47,7 @@ backend/schemas:
 
 ## Frontend Research 
 [link to issue](https://github.com/uiowaSEP2024/002_ImagePro/issues/18)
+
 It looks like our Frontend is comprised of React components and tested using Jest. I believe we are all unfamiliar with that so some outside learning will need to happen.
 
 As far as features, provider accounts have 4 main things they can do:
