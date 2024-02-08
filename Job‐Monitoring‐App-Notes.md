@@ -1,5 +1,6 @@
 
-## Demoing the app [link to issue](https://github.com/uiowaSEP2024/002_ImagePro/issues/44)
+# Demoing the app 
+[link to issue](https://github.com/uiowaSEP2024/002_ImagePro/issues/44)
 
 trackerapi/demo/mockscript.py: shows a demo of how the process works.
 - they create a trackerapi() object with an api key
@@ -10,7 +11,8 @@ trackerapi/demo/mockscript.py: shows a demo of how the process works.
   trackerEventAPI object
 -  This file is important for seeing what items you need in the db or set up prior to sending a job to the db
 
-## TrackerApi [link to issue](https://github.com/uiowaSEP2024/002_ImagePro/issues/21)
+## TrackerApi 
+[link to issue](https://github.com/uiowaSEP2024/002_ImagePro/issues/21)
 
 trackerapi/trackerapi/api.py:
 - has the backend routes initialized in the file
@@ -20,7 +22,8 @@ trackerapi/trackerapi/api.py:
   This object that contains the original TrackerAPI object and the provider_job_id. This object as
   well as the TrackerAPI object can both call sendEvent() which creates an event in the db and returns a TrackerEventAPI object, which does not seem to have a use that I can tell.
 
-## Backend Research [link to issue](https://github.com/uiowaSEP2024/002_ImagePro/issues/19)
+## Backend Research 
+[link to issue](https://github.com/uiowaSEP2024/002_ImagePro/issues/19)
 
 The backend is expecting the request to have a header named "x-api-key" with the api key as its value. The api key is then pulled from the header.
 
@@ -42,7 +45,8 @@ backend/app/services:
 backend/schemas:
 - FastAPI uses these schemas to automatically parse request bodies in http requests into json format and populate objects. Ex: in backend/app/routers/events.py, the create_event function has a parameter event of type schemas.EventCreatePublic. That schema defines the json format for the event and the request body data is used to populate this json object, which is then inserted into the 'event' parameter.
 
-## Frontend Research [link to issue](https://github.com/uiowaSEP2024/002_ImagePro/issues/18)
+## Frontend Research 
+[link to issue](https://github.com/uiowaSEP2024/002_ImagePro/issues/18)
 It looks like our Frontend is comprised of React components and tested using Jest. I believe we are all unfamiliar with that so some outside learning will need to happen.
 
 As far as features, provider accounts have 4 main things they can do:
