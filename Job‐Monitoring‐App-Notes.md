@@ -10,7 +10,7 @@ trackerapi/demo/mockscript.py: shows a demo of how the process works.
   trackerEventAPI object
 -  This file is important for seeing what items you need in the db or set up prior to sending a job to the db
 
-## TrackerApi
+## TrackerApi [link to issue](https://github.com/uiowaSEP2024/002_ImagePro/issues/21)
 
 trackerapi/trackerapi/api.py:
 - has the backend routes initialized in the file
