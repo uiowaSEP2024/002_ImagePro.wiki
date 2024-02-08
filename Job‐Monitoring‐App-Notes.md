@@ -1,5 +1,5 @@
 
-## Demoing the app
+## Demoing the app [link to issue](https://github.com/uiowaSEP2024/002_ImagePro/issues/44)
 
 trackerapi/demo/mockscript.py: shows a demo of how the process works.
 - they create a trackerapi() object with an api key
