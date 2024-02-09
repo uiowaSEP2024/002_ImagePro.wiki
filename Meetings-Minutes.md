@@ -1,3 +1,42 @@
+# 02-09-2024 Sprint 1 Retro
+Members:
+
+What we succeeded in:
+
+What we failed in:
+
+What we can do for next sprint:
+
+
+***
+
+# 02-09-2024 Scrum
+
+Members: Zach, Audrey, Michal, Ivan
+
+- Discussed and finished up work on Sprint 1 wiki
+- Determined we need a better process for issues, will discuss more during retro later today
+
+***
+
+# 02-08-2024 Working Meeting
+
+Members: Zach, Audrey, Michal, Ivan ~2.5 hours
+
+- Walked through SonarCloud and made sure everyone could see the dashboard
+- Spent time debugging our backend environment and updating user manual
+- Debugged a failing unit test in our Ruff pr and got it merged (took most of the meeting)
+- Fixed instances of duplicate code
+- Began working on Sprint 1 wiki and had a burn down chart discussion
+
+Action Items:
+- [x] Finish up Sprint 1 wiki
+- [x] Finish up burn down chart generation
+- [ ] Talk to Curt about raising threshold for duplicate code percentage
+- [ ] Plan for sprint 2
+
+***
+
 # 02-08-2024 Working Meeting
 
 Members: Zach, Audrey, Michal, Ivan   ~2 hours
@@ -16,18 +55,17 @@ Goals:
 - finish research on frontend (Audrey)
 - Create testing plans and wrap-up for sprint 1
 
+***
+
 # 02-07-2024 Stand-up
 
 Members: Zach, Audrey, Michal, Ivan   ~40 min
-
 
 - Discussing PR for medical imaging creation tool
   - This will be used to simulate interactions between hospitals and medical imaging companies 
 - Sonarcloud static analysis will get set up when we get permissions from Curt
 - Have multiple stand alone apps with different dependency files, we need a development env that contains all req files and the app contains links to each file.
 - Need to investigate the app more and figure out how to run mockscript
-
-
 
 Goals:
 - Get burndown chart tool set up (Zach)
@@ -36,10 +74,7 @@ Goals:
 - set up sonarcloud (Audrey)
 - Create testing plans and wrap-up for sprint 1
 
-
-
-
-
+***
 
 # 02-05-2024 Stand-up
 
@@ -56,6 +91,7 @@ Goals:
 - Understanding the job workflows on job-monitoring-app and how those are set up
 - Deploy job-monitoring-app to AWS by sprint end
 
+***
 
 # 02-01-2024 Sprint Planning/Working Meeting (Two sessions)
 
@@ -77,6 +113,7 @@ TODO:
 - Improve Wiki with standards (Team)
 - Integrate job-monitoring-repo (Zach, Ivan)
 
+***
 
 # 01-31-2024 Sprint Planning/Discussion
 
@@ -96,6 +133,8 @@ TODO:
 - Set up AWS
 - Integrate job-monitoring-app repo with ours
 
+***
+
 # 01-29-2024 Scrum
 
 Members: Zach, Ivan, Michal, Audrey
@@ -110,6 +149,8 @@ TODO:
 - Continue our book report research
 - brainstorm user stories
 - AWS
+
+***
 
 # 01-25-2024 Project Discussion (First team meeting)
 
@@ -126,6 +167,8 @@ TODO:
 - Continue our book report research
 - brainstorm user stories
 - AWS
+
+***
 
 # 01-24-2024 Project Pitch with Prof. Johnson
 
