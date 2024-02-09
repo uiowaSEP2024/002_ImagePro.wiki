@@ -38,7 +38,7 @@ We successfully set up the old project (the job monitoring app) and are able to 
 We spent this sprint learning the job-monitoring-app and getting it working for all of our environments. Because of this no new features were added. We plan to enhance and add new features to the 'Tracker' app in future sprints.
 
 # Metrics
-- Total points accomplished: 38
+- Total points accomplished: 30
 - Backend test coverage: 96%
 - CDK infra test coverage: 89%
 - Frontend test coverage: 73%
