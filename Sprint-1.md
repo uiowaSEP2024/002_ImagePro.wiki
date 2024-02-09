@@ -39,6 +39,10 @@ We spent this sprint learning the job-monitoring-app and getting it working for 
 
 # Metrics
 - Total points accomplished: 38
+- Backend test coverage: 96%
+- CDK infra test coverage: 89%
+- Frontend test coverage: 73%
+- TrackerApi test coverage: 93%
 
 
 
