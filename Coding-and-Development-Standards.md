@@ -17,6 +17,7 @@ def function(a, b):
 
 ## **Naming conventions:**
 - issues: The name is a short descriptive name. The description must follow the "As a ___, so that ___, I want ___" format
+  and have acceptance criteria listed.
 - branches: Branch names should reflect the feature, bug, or task they're associated with, often including a type prefix and a short descriptor. Including an issue or task ID (if your project uses a tracker) can also be helpful for traceability.
 
 
