@@ -61,7 +61,7 @@ Goals:
 
 ***
 
-# 02-07-2024 Stand-up
+# 02-07-2024 Scrum
 
 Members: Zach, Audrey, Michal, Ivan   ~40 min
 
@@ -80,7 +80,7 @@ Goals:
 
 ***
 
-# 02-05-2024 Stand-up
+# 02-05-2024 Scrum
 
 Members: Zach, Audrey, Michal, Ivan
 
