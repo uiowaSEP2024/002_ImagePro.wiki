@@ -28,7 +28,7 @@
 
 ## Burndown
 
-![image](https://github.com/uiowaSEP2024/002_ImagePro/assets/44876465/fcec6ef1-0e37-4620-bbdc-482cb7c8b4ab)
+![image](https://github.com/uiowaSEP2024/002_ImagePro/assets/106177326/69941ca2-b90d-4c4e-b0dc-353b1449ac8f)
 
 
 # MVP Summary
