@@ -49,4 +49,5 @@ We spent this sprint learning the job-monitoring-app and getting it working for 
 1. Lower our duplicate code percentage
 2. Finish getting our app deployed on AWS
 3. Create more robust documentation for the backend, especially around postgres
+4. Modify Example Tool to simulate real-world product running in the system
 
