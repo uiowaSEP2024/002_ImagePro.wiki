@@ -38,6 +38,7 @@ We spent this sprint learning the job-monitoring-app and getting it working for 
 * Both Ivan and I came accross an error with postgres due to no role for postgres existing. We both ran the command createuser -s postgres to solve this.
 3. Finding burn-down chart tools
 * We could not find a good tool to generate a burn-down chart for our sprint. We currently use excel as a means to create a very simple chart. We are still working on deciding what and how to generate these charts.
+4. Establishing a process for issue creation and tracking. As this improves we will have better direction and velocity for each sprint.
 
 
 # Main Goals for Sprint 2
