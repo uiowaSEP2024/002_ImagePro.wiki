@@ -20,9 +20,11 @@
 - [x] Create example Medical Imaging tool #31
 - [x] Deploy job-mon-app locally to create a job #44
 
-# Tasks Left
-- [ ] Set up AWS accounts and authentication
+# Tasks Leftover
+- [ ] Set up AWS accounts and authentication #33
 - [ ] Better project views #37
+- [ ] Adding correct permissions for Amazon CDK #29
+- [ ] Reorganize code base #40
 
 # MVP Summary
 
@@ -30,6 +32,9 @@
 We spent this sprint learning the job-monitoring-app and getting it working for all of our environments. Because of this no new features were added. We plan to enhance and add new features to the 'Tracker' app in future sprints.
 
 # Metrics
+- Total points accomplished: 38
+
+
 
 # Problems Faced and Resolutions
 1. Getting workflows to pass
