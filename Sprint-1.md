@@ -31,5 +31,15 @@
 # Metrics
 
 # Problems Faced and Resolutions
+1. Getting workflows to pass
+* We had multiple instances where our CI workflows would fail. A few problems we faced were due to permissions, out of date versions, and being unable to find files due to incorrect imports. We did pair-programming to fix most of these issues. When we implemented ruff as a pre-commit hook we discovered a failing unit test in a workflow. This was difficult to track down and to try and resolve this issue we ran tests on specific commits to see where the failure originated.
+2. Getting the backend (postgres) running for some of our environments.
+* Both Ivan and I came accross an error with postgres due to no role for postgres existing. We both ran the command createuser -s postgres to solve this.
+3. Finding burn-down chart tools
+* We could not find a good tool to generate a burn-down chart for our sprint. We currently use excel as a means to create a very simple chart. We are still working on deciding what and how to generate these charts.
+
 
 # Main Goals for Sprint 2
+1. Lower our duplicate code percentage
+2. Finish getting our app deployed on AWS
+3. Create more robust documentation for the backend, especially around postgres
