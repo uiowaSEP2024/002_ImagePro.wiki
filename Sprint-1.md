@@ -26,7 +26,13 @@
 - [ ] Adding correct permissions for Amazon CDK #29
 - [ ] Reorganize code base #40
 
+## Burndown
+
+![image](https://github.com/uiowaSEP2024/002_ImagePro/assets/44876465/fcec6ef1-0e37-4620-bbdc-482cb7c8b4ab)
+
+
 # MVP Summary
+We successfully set up the old project (the job monitoring app) and are able to run example jobs and track their status.
 
 # Features added
 We spent this sprint learning the job-monitoring-app and getting it working for all of our environments. Because of this no new features were added. We plan to enhance and add new features to the 'Tracker' app in future sprints.
