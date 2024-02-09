@@ -1,15 +1,7 @@
 # 02-09-2024 Sprint 1 Retro
-Members:
+Members: Zach, Audrey, Michal, Ivan
 
-What we succeeded in:
-
-What we failed in:
-
-What we can do for next sprint:
-(From class discussion)
-- Include HTML comments in our templates
-- Determine what we want and don't want to include in git from the .idea directory
-- Add the aws pre-commit hook (see team 4's file)
+Notes about this meeting is in the Sprint 1 Wiki
 
 
 ***
