@@ -61,3 +61,36 @@ We spent this sprint learning the job-monitoring-app and getting it working for 
 3. Create more robust documentation for the backend, especially around postgres
 4. Modify Example Tool to simulate real-world product running in the system
 
+# Retrospective
+
+## Things that worked:
+
+- Communication was really effective. Everyone did good at participating at every meeting, coding together, asking questions
+  and providing help.
+
+- Documentation of issues and processes is going well. We have extensive documentation on our processes and information
+  on the various components of our app and project. We also have good meeting minutes.
+
+## Things that could be improved:
+
+- Need a less generic pull request template. Add more templates for chores. Comment out example text on templates.
+
+- Need to schedule a sprint set up meeting where we create sufficient amount of issues and
+  populate the next sprint's backlog. This should be done before we start on the sprint. Proper tracking 
+  processes need to be documented in Standards. This included labeling, adding issues to the project, dating the issues at 
+  creation and at completion, and modifying the milestones and other criteria at the beginning and throughout the sprint.
+
+- Smaller issues and pull requests. We need to break down our tasks that we are tackling into smaller more manageable
+  pieces.
+
+- Get everyone's environment configured correctly so that we are all on the same settings and can run our applications
+  consistently.
+
+## Plans for improvement:
+
+- Sprint start-up meeting to populate backlog and configure our tracking tools to ensure process is moving smoothly.
+  Along with that, ensuring that all issues are configured correctly with labels, dates, etc.
+
+- More research on certain milestones that are giving us big obstacles (AWS)
+
+
