@@ -16,8 +16,13 @@ def function(a, b):
 ```
 
 ## **Naming conventions:**
-- issues: The name is a short descriptive name. The description must follow the "As a ___, so that ___, I want ___" format
-  and have acceptance criteria listed.
+- issues: 
+  - User Stories: The name is a short descriptive name. The description must follow the "As a ___, so that ___, I want ___" format
+    and have acceptance criteria listed.
+  - Feature Implementations: Detail the technical requirements and implementations of an enhancement to the project, are tied to a user  
+    story. Must be pointed using the Fibonacci scale labels
+  - Chore: Fixes that are not associated to a specific user story but are updates that need to be done and documented
+
 - branches: Branch names should reflect the feature, bug, or task they're associated with, often including a type prefix and a short descriptor. Including an issue or task ID (if your project uses a tracker) can also be helpful for traceability.
 
 
