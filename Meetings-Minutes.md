@@ -1,3 +1,17 @@
+# 02-12-2024 Scrum
+Members: Zach, Audrey, Michal, Ivan
+
+- Not a lot of work done over the weekend, no updates
+- Discussed high level scope of sprint 2
+> 1. ER Diagrams (Zach and Audrey)
+> 2. Finish up AWS deployment and Orthanc setup (Ivan and Michal)
+> 3. Enchance example tool's logging (Ivan and Michal)
+- Michal informed he will be gone next week
+- Created a high level diagram of our application
+- Planning to meet later today to create user stories and community program
+
+***
+
 # 02-09-2024 Sprint 1 Retro
 Members: Zach, Audrey, Michal, Ivan
 
