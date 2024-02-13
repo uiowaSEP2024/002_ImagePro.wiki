@@ -1,5 +1,14 @@
+# 02-12-2024 Working Meeting
+Members: Zach, Audrey ~1 hr
+
+- Created a few issues regarding diagram creation and the billing feature
+- Paired on creating an ER diagram of the original job-monitoring-app
+
+***
+
+
 # 02-12-2024 Scrum
-Members: Zach, Audrey, Michal, Ivan
+Members: Zach, Audrey, Michal, Ivan ~20 mins
 
 - Not a lot of work done over the weekend, no updates
 - Discussed high level scope of sprint 2
@@ -13,7 +22,7 @@ Members: Zach, Audrey, Michal, Ivan
 ***
 
 # 02-09-2024 Sprint 1 Retro
-Members: Zach, Audrey, Michal, Ivan
+Members: Zach, Audrey, Michal, Ivan ~30 mins
 
 Notes about this meeting is in the Sprint 1 Wiki
 
@@ -22,7 +31,7 @@ Notes about this meeting is in the Sprint 1 Wiki
 
 # 02-09-2024 Scrum
 
-Members: Zach, Audrey, Michal, Ivan
+Members: Zach, Audrey, Michal, Ivan ~20 mins
 
 - Discussed and finished up work on Sprint 1 wiki
 - Determined we need a better process for issues, will discuss more during retro later today
