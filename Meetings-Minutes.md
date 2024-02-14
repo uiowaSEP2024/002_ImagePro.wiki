@@ -1,3 +1,27 @@
+# 02-13-2024 Working Meeting
+Members: Ivan, Michal  4h
+
+- Implemented Orthanc PACS servers for the internal system and the mock hospital
+- Analyzed and design the logging system for the project. Crucially, we identified different logging needs for various stakeholders:
+    - Hospitals do not care about the inner workings of products and want to see simpler steps
+    - Our clients want to know when and why their product fail. They will want tailored logging system for their products
+- Discussed the system organization and design to manage multiple components
+- Implemented initial logging to the data receiver system
+- Implemented initial logging to the example medical imaging product
+
+***
+
+
+# 02-13-2024 Working Meeting
+Members: Zach, Audrey, Michal, Ivan 30 min
+
+- Discussed the testing strategy for our project and work on the presentation
+- Discussed the tasks for the sprint
+- Discussed questions for the last year team - Zach is meeting with them
+
+***
+
+
 # 02-12-2024 Working Meeting
 Members: Zach, Audrey ~1 hr
 
