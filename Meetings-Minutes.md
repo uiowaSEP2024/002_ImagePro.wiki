@@ -1,5 +1,5 @@
 # 02-14-2024 Scrum
-Members: Ivan, Zach, Audrey
+Members: Ivan, Zach, Audrey 20 mins
 
 - Ivan and Michal created a PR the initial setup for a pyorthanc server and logging system
 - We discussed our testing plan to prep for our presentation
