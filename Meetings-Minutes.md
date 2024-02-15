@@ -1,3 +1,12 @@
+# 02-14-2024 Scrum
+Members: Ivan, Zach, Audrey
+
+- Ivan and Michal created a PR the initial setup for a pyorthanc server and logging system
+- We discussed our testing plan to prep for our presentation
+- Zach and I will continue to work through database design, will get more info on what needs to be added in tomorrow's working meeting
+
+***
+
 # 02-13-2024 Working Meeting
 Members: Ivan, Michal  4h
 
