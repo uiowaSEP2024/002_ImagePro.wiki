@@ -1,3 +1,14 @@
+# 02-15-2024 Working Meeting
+Members: Ivan, Zach, Audrey, Michal ~1.5hrs
+
+- Michal and Audrey worked on getting pytest to exclude certain directories
+- Worked on testing presentation
+- Discussed orthanc logger Ivan and Michal created
+- Created a high level diagram and had a discussion on what will need to be added to our database design in order to support tech providers, hospitals, and PACS
+- Michal and Zach paired on how to connect the orthanc logger to the trackerapi
+
+***
+
 # 02-14-2024 Scrum
 Members: Ivan, Zach, Audrey 20 mins
 
