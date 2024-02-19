@@ -3,6 +3,7 @@ Members: Ivan, Zach, Audrey
 
 - Ivan worked on dockerizing the orthanc server
 - Zach and Audrey will pair on connecting the logger with the trackerapi later today. Some work needs to be done to update the backend and create some more methods in the trackerapi
+- Our team priority this week is to finish up connecting the logger to the trackerapi so that our MVP for sprint 2 can produce a general job configuration
 
 Action Items:
 * Figure out how to test docker images
