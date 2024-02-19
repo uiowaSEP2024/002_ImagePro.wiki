@@ -1,3 +1,17 @@
+# 02-19-2024 Working Meeting
+Members: Ivan, Zach, Audrey
+
+- Ivan worked on dockerizing the orthanc server
+- Zach and Audrey will pair on connecting the logger with the trackerapi later today. Some work needs to be done to update the backend and create some more methods in the trackerapi
+
+Action Items:
+* Figure out how to test docker images
+
+***
+
+
+
+
 # 02-15-2024 Working Meeting
 Members: Ivan, Zach, Audrey, Michal ~1.5hrs
 
