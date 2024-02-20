@@ -1,4 +1,17 @@
 # 02-19-2024 Working Meeting
+Members: Ivan, Zach, Audrey ~3hrs
+
+- Zach created an updateEvent function and necessary routing to connect the trackerapi with our logger tool.
+- Ran into tons of import issues on all of our environments, Ivan helped and gave a crash course on symlinks and setting up virtual environments (took about 2 hrs to resolve the issues)
+- Audrey looked at the jobs component of the frontend to determine how the steps of the jobs were getting pulled and displayed from the backend
+- We can successfully run the app and see the job configuration that was created in our logger but are getting Key Errors/500 errors when running our logger so we still have some work to do
+
+
+
+***
+
+
+# 02-19-2024 Scrum
 Members: Ivan, Zach, Audrey
 
 - Ivan worked on dockerizing the orthanc server
