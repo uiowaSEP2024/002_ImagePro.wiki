@@ -1,12 +1,6 @@
 Dates: 2-12-24  --> 2-23-24
 
 
-Points Planned: 54
-
-Points completed: 39
-
-
-
 # Tasks Completed
 - [x] #37 Better Project Views
 - [x] #47 Update Templates
@@ -51,11 +45,11 @@ Points completed: 39
 
 
 # Metrics
-- Total points accomplished: 
+- Points Planned: 54
+- Total points accomplished: 39
 - Backend test coverage: 96
-- CDK infra test coverage: 
 - Frontend test coverage: 74
-- TrackerApi test coverage: 
+- TrackerApi test coverage: 74
 
 
 
@@ -75,18 +69,35 @@ Points completed: 39
 # Retrospective
 
 ## Things that worked:
-- 
 
+- Despite having an increase in outside obligations for some team members, we were still able to accomplish a lot this sprint getting new functionality integrated with the old functionality.
+
+- Our ability to document code and make our code cleaner and more readable has improved by a lot. This will make our project much easier to modify as we move forward.
+
+- Our issue creation and tracking has improved since last sprint, which was one of our main goals for this sprint
+
+- We discovered a lot of issues that worked and didn't work regarding process and implemented them, including pull request etiquette and documentation
+
+- Gained a much deeper understanding of the old code base as we continue to dive into it
 
 
 ## Things that could be improved:
 
 - We need to make smaller more modular pull requests so that integrating new code into our main branch isn't so much of a hassle. We end up producing a lot less bugs this way and create more code at a faster pace
 
+- Meeting agendas are something that we have not been implementing that would expedite our process and make us more efficient
 
-
+- Better timeboxing of issues when creating new things to add to our project
 
 
 ## Plans for improvement:
+
+- Had a meeting about pull requests and understanding best practices for implementing new code (ie make pull requests smaller and modular)
+
+- Put an agenda in our meeting minutes for non-scrum meetings
+
+
+
+
 
 
