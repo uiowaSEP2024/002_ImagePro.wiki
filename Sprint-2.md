@@ -65,7 +65,7 @@ Points completed: 39
 
 - Changing the schema of the backend proved to be harder than expected because of all the references to the old schema throughout the project. There are still some unknown errors as to why the schema change made by us is still encountering issues. This is high priority and needs to be explored ASAP.
 
--
+- A lot of bugs with the job_monitoring_app, many of which take a long time to debug due to lack of familiarity with the methods they used and lack of documentation. We are currently combing through the job_monitoring_app to create extensive documentation and comments.
 
 
 
@@ -75,10 +75,15 @@ Points completed: 39
 # Retrospective
 
 ## Things that worked:
+- 
 
 
 
 ## Things that could be improved:
+
+- We need to make smaller more modular pull requests so that integrating new code into our main branch isn't so much of a hassle. We end up producing a lot less bugs this way and create more code at a faster pace
+
+
 
 
 
