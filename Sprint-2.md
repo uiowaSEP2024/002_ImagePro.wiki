@@ -3,7 +3,7 @@ Dates: 2-12-24  --> 2-23-24
 
 Points Planned: 53
 
-points completed: 38
+Points completed: 38
 
 
 
@@ -51,9 +51,9 @@ points completed: 38
 
 # Metrics
 - Total points accomplished: 
-- Backend test coverage: 
+- Backend test coverage: 96
 - CDK infra test coverage: 
-- Frontend test coverage: 
+- Frontend test coverage: 74
 - TrackerApi test coverage: 
 
 
@@ -62,7 +62,7 @@ points completed: 38
 
 
 
-# Main Goals for Sprint 2
+# Main Goals for Sprint 3
 
 
 # Retrospective
