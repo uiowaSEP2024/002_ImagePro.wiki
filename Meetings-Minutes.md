@@ -1,3 +1,34 @@
+# 02-22-2024 Working Meeting
+Members: Ivan, Zach, Audrey ~1hr
+
+- Got some PRs reviewed and merged
+- Zach and Audrey began working on changing our event model to accept another enum role ("pending")
+- Showed new frontend changes
+- Closed some issues and modified start and end dates to prep for retro
+
+***
+
+# 02-21-2024 Scrum
+Members: Ivan, Zach, Audrey ~15mins
+
+- Ivan created/merged a PR for docstrings
+- Audrey realized 2 of Cypress tests are failing and created a bug issue
+
+Discussed what is left to be done for the week:
+* Zach/Ivan -> fixing pr 80-connect-logger-to-api
+* Audrey -> frontend changes
+
+
+***
+
+# 02-20-2024 Working Meeting
+Members: Ivan, Zach, Audrey ~30mins
+
+- Ivan helped Zach with his environment setup and running our logger and example tool
+- Zach gave us a rundown on our updated database schema courtesy of Michal
+
+***
+
 # 02-19-2024 Working Meeting
 Members: Ivan, Zach, Audrey ~3hrs
 
