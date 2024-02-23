@@ -3,6 +3,13 @@
 
 ***
 
+Tools Used:
+Pycharm
+Python version:3.10
+Node version:20.11.1
+
+***
+
 ## **Python Files:**
 - use typing
 ```
