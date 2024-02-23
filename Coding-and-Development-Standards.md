@@ -3,10 +3,10 @@
 
 ***
 
-Tools Used:
-Pycharm
-Python version:3.10
-Node version:20.11.1
+Tools Used: 
+Pycharm  
+Python version:3.10  
+Node version:20.11.1  
 
 ***
 
