@@ -61,6 +61,12 @@ Points completed: 39
 
 # Problems Faced and Resolutions
 
+- Importing the trackerapi module into the orthanc_data_logging module was difficult due to the import structure of the job_monitoring_app and the structure of our project. We resolved this by modifying the import structure and our PYTHONPATH variable.
+
+- Changing the schema of the backend proved to be harder than expected because of all the references to the old schema throughout the project. There are still some unknown errors as to why the schema change made by us is still encountering issues. This is high priority and needs to be explored ASAP.
+
+-
+
 
 
 # Main Goals for Sprint 3
