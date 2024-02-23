@@ -1,9 +1,9 @@
 Dates: 2-12-24  --> 2-23-24
 
 
-Points Planned: 53
+Points Planned: 54
 
-Points completed: 38
+Points completed: 39
 
 
 
@@ -23,6 +23,7 @@ Points completed: 38
 - [x] #94 Sonar needs to ignore Test dirs
 - [x] #99 Better error messaging on frontend
 - [x] #100 Missing Requirements
+- [x] #107 Failing event datetime test
 
 # Tasks Leftover
 - [ ] #63 Extend Example tool to interact with PACS via Pydicom
