@@ -39,9 +39,12 @@ Dates: 2-12-24  --> 2-23-24
 
 
 # MVP Summary
-
+- Currently our app runs the original job_monitoring_app that is integrated with the orthanc_logger_agent which receives mock jobs and uses to trackerapi to log these into the database and show them on the front end
 
 # Features added
+- Added implementation to orthanc_logger_agent
+- Integration between trackerapi and orthanc_logger_agent
+- Refactoring of job_monitoring_app 
 
 
 # Metrics
@@ -64,6 +67,10 @@ Dates: 2-12-24  --> 2-23-24
 
 
 # Main Goals for Sprint 3
+
+- Make major changes to the database schema to be made my Zach and Audrey
+
+- Implement the receiver agent fully to a minimum viable product
 
 
 # Retrospective
