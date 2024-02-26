@@ -7,6 +7,7 @@ Dates: 2-12-24  --> 2-23-24
 - [x] #48 ER Diagram of old job-mon-app
 - [x] #49 ER Diagram for new app
 - [x] #62 Set up Orthanc Configs for Client and Example Tool
+- [x] #73 Acceptance Testing
 - [x] #76 Additional DICOM data
 - [x] #79 Configuration for pytest-cov
 - [x] #80 Connect Server Logger to API
@@ -25,7 +26,6 @@ Dates: 2-12-24  --> 2-23-24
 - [ ] #66 Refactor naming for backend
 - [ ] #70 Compatible logging system for example tool
 - [ ] #71 New database design implementation
-- [ ] #73 Acceptance Testing
 - [ ] #77 Dependency Upgrades
 - [ ] #78 Upgrade Pydantic
 - [ ] #89 Fix frontend so we can see step progress
