@@ -34,6 +34,7 @@ Dates: 2-12-24  --> 2-23-24
 - [ ] #106 Change Status Schema
 
 ## Burndown
+![image](https://github.com/uiowaSEP2024/002_ImagePro/assets/44876465/ebc11929-5802-469a-8bce-c7057793e506)
 
 
 
