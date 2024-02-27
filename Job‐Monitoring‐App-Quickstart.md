@@ -60,12 +60,22 @@ For more information on the original job-monitoring-app, see the wiki linked at 
    > you can download Docker [here](https://docs.docker.com/get-docker/).
    > If error 'Docker Daemon not running' is raised, then start the docker desktop application and try again.
    
-8. Open up a second terminal and cd into job-monitoring-app/backend. Run steps 8+ in this second terminal
+8. Open up a second terminal and cd into job-monitoring-app/backend. Run steps 8+ in this second terminal.
    Apply migrations to the database to set it up using the command:
    ```bash
    APP_ENV=development alembic upgrade head
    ```
-   
+   [Optional] To seed the db run this command in the terminal:
+   ```bash
+   python tasks.py db:dev:seed
+   ```
+   [Optional] To view your db in the terminal run:
+   ```bash
+   psql -U postgres
+   ```
+   You can then run postgres specific commands or query the db using SQL commands. For more database specific shortcut commands (i.e. dropping, 
+   creating, upgrading, seeding) look at the file tasks.py
+
 9. Finally, to start the application, run the following script:
    ```bash
    bash run-dev.sh
