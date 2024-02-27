@@ -1,3 +1,29 @@
+# 02-26-2024 Sprint Planning
+Members: Ivan, Zach, Audrey, Michal ~30mins
+
+- Moved issues into our Sprint 3 project
+- Estimated how many points we can complete this sprint, see Sprint 3 wiki
+- Created two new milestones for this sprint 
+
+***
+
+# 02-26-2024 Scrum
+Members: Ivan, Zach, Audrey, Michal ~20mins
+
+- Generated our burndown chart for sprint 2
+- Zach and Audrey are still troubleshooting migrations
+- Ivan and Michal will be working on flushing out the receiver agent this week
+- Zach and Audrey will continue making db schema changes
+
+***
+
+# 02-23-2024 Sprint Retro
+Members: Ivan, Zach, Audrey ~30mins
+
+Details are in Sprint 2 Wiki page
+
+***
+
 # 02-22-2024 Working Meeting
 Members: Ivan, Zach, Audrey ~1hr
 
