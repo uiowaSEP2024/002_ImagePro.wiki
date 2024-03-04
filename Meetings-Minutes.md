@@ -1,3 +1,35 @@
+# 03-01-2024 Working Meeting
+Members: Ivan, Zach, Audrey ~1 hr
+
+Agenda:
+- Pair on db schema changes
+
+Zach and Audrey continued pairing on the db schema changes using our new process we discussed in Scrum this morning. It is going much better. We are making small commits and then plan to squash them. Ivan demonstrated the new dockerfile he created for the example tool and how it builds. It is quite large so Ivan and Michal are going to pair on how to make it smaller. We plan to continue working on this items over the weekend and early next week.
+
+***
+
+# 03-01-2024 Scrum
+Members: Ivan, Michal, Zach, Audrey ~30 mins
+
+Had an in depth discussion on how to manage our db schema changes. We decided that we will do it directory by directory since the backend can run without the frontend. Ivan gave a demo on cherry picking and squashing commits via the git GUI in pycharm. Ivan and Michal discussed how we can use Docker Network to create a comprehensive local development environment that will significantly sped up our development process.
+
+Action Items:
+- Watch the docker network video Ivan linked in Teams chat
+
+
+***
+
+# 02-29-2024 Working Meeting
+Members: Zach, Audrey, Michal ~1 hr
+
+Agenda:
+- Michal demo automatic data retrieval from PACS
+
+Overview:
+We each gave a brief overview of the directories we are currently working in (Audrey -frontend, Zach -backend, Michal -example tool). Zach and Audrey paired on attempting to update the db schema to rename jobs to studies. It is a lot of work and we need to figure out how to do it more modularly.
+
+***
+
 # 02-26-2024 Sprint Planning
 Members: Ivan, Zach, Audrey, Michal ~30mins
 
