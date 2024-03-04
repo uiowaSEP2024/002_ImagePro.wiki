@@ -26,4 +26,48 @@ Template Manual Tests
 
 ***
 
+ ### Test Case ID: 01
+**Title**: Dockerized Orthanc Works 
 
+**Prerequisites**:
+- Ensure Docker is installed
+
+**Steps**:
+1. Run `create_and_run_orthanc_docker.sh`
+2. Select Internal Orthanc when prompted
+
+**Expected Result**:
+- Orthanc is port forwarded to localhost:8026
+- Orthanc can communicate with Example hospital orthanc 
+
+**Actual Result**:
+- Orthanc is port forwarded to localhost:8026
+- Orthanc can communicate with Example hospital orthanc 
+
+**Status**:
+- Passing 
+
+***
+
+ ### Test Case ID: 02
+**Title**: Dockerized Example tool Works
+
+**Prerequisites**:
+- Ensure Docker is installed
+
+**Steps**:
+1. Run `build_brain_mask_tool_docker.sh`
+2. Run `example_run_brain_mask_tool_docker.sh`
+
+**Expected Result**:
+- Docker image is built after step 1
+- Docker Container is run successfully and then destroyed after running  
+
+**Actual Result**:
+- Docker image is built after step 1
+- Docker Container is run successfully and then destroyed after running  
+
+**Status**:
+- Passing 
+
+***
