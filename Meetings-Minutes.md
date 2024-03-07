@@ -1,3 +1,24 @@
+# 03-07-2024 Working Meeting
+Members: 
+
+Agenda: 
+- go over Dockerfile for frontend 
+- discuss the bug we currently have in main
+
+
+***
+
+
+
+# 03-04-2024 Scrum
+Members: Ivan, Zach, Audrey, Michal
+
+Updated some wiki pages and issues to prep for our SCM meeting with Curt. Zach and Audrey are finishing up the db schema changes for studies, should hopefully have it done by EOD. Michal is working on building out the functionality for the receiver agent to connect orthanc servers and our logger. Ivan/Michal are still working on Dockerizing the rest of our application.
+
+***
+
+
+
 # 03-01-2024 Working Meeting
 Members: Ivan, Zach, Audrey ~1 hr
 
