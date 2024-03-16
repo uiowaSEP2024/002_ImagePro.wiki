@@ -1,9 +1,22 @@
+# 03-08-2024 Working Meeting
+Members: Audrey, Zach ~20 mins
+
+Agenda: 
+- test the job config to study config branch
+
+Zach and Audrey did some more testing on job to study config branch after reordering some migrations. Some downgrade errors were occuring but these were fixed by adding a default value to a column.
+
+
+***
+
 # 03-07-2024 Working Meeting
-Members: 
+Members: Audrey, Zach, Ivan, Michal ~2 hours
 
 Agenda: 
 - go over Dockerfile for frontend 
 - discuss the bug we currently have in main
+
+The Dockerfile for the frontend is good to go for now. Audrey, Ivan, and Zach paired on trying to fix the bug in main. This bug occurred when trying to create a study in the orthanc receiver agent and log. We discovered that we were trying to slice into a dictionary so we slightly modified some code and were able to get the agent to run. Now we are running into an error with our BrainTool and this still needs to be looked into. Audrey worked on finishing up renaming job configurations to study configurations in our db schema and while the team tested the branch Michal discovered that the migrations do not work if there is already data in the db. Zach and Audrey paired on this error and reordered some migrations.
 
 
 ***
@@ -11,7 +24,7 @@ Agenda:
 
 
 # 03-04-2024 Scrum
-Members: Ivan, Zach, Audrey, Michal
+Members: Ivan, Zach, Audrey, Michal ~30 mins
 
 Updated some wiki pages and issues to prep for our SCM meeting with Curt. Zach and Audrey are finishing up the db schema changes for studies, should hopefully have it done by EOD. Michal is working on building out the functionality for the receiver agent to connect orthanc servers and our logger. Ivan/Michal are still working on Dockerizing the rest of our application.
 
