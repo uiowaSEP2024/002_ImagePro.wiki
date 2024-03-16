@@ -1,6 +1,6 @@
 Dates: 2-24-24  --> 3-9-24
 
-
+(wip needs to be updated when we close issues as a team)
 # Tasks Completed
 - [x] #106 Change Status Schema
 - [x] #95 Fix Cypress Testing
@@ -11,13 +11,24 @@ Dates: 2-24-24  --> 3-9-24
 - [x] #121 Use ENV File for API key
 - [x] #124 Create PACS table
 - [x] #57 Dockerize Example tool
+- [x] #129 Decrease size of BrainTool Docker image
+- [x] #118 Orthanc Reciever Agent to download stable studies
 - [x] #57 Dockerize Example tool
-- [x] #57 Dockerize Example tool
-- [x] #57 Dockerize Example tool
-- [x] #57 Dockerize Example tool
+- [x] #135 hacky workaround for orthanc receiver agent
 
 # Tasks Leftover
-- [ ] 
+- [ ] #114 Update job configurations to study configurations
+- [ ] #58 Dockerizing Frontend and Backend
+- [ ] #64 Return Results to client via Orthanc
+- [ ] #127 Update studies table to have new information
+- [ ] #60 Create a docker compose for local development
+- [ ] #77 Dependency Upgrades
+- [ ] #78 Upgrade pydantic
+- [ ] #65 Refactor Naming for frontend
+- [ ] #66 Refactor Naming for backend
+- [ ] #117 Homogenize step and event
+- [ ] #126 Update user tables
+- [ ] #70 Compatible logging system for example tool
 
 ## Burndown
 
@@ -28,9 +39,9 @@ Dates: 2-24-24  --> 3-9-24
 Our system is able to accept connections from the hospital, process the data automatically and pass it through our mock client's product, and return the product results back to the hospital while monitoring all those steps in the system and providing live visualizations for providers and hospitals in our frontend app.
 
 The technical improvements include:
-- redesigned database (renaming of tables)
+- redesigned database (renaming of tables, new tables added)
 - functional medical data management (PACS) servers
-- dockerized system components (PACS, frontend, backend, api)
+- dockerized system components (PACS)
 - redesigned and integrated frontend (new icons, displays all steps and shows statuses)
 
 
