@@ -1,18 +1,66 @@
-## Objective
+Dates: 2-24-24  --> 3-9-24
 
-Have a Minimum Viable Product with limited features but full system functionality in a local environment. This system will be able to accept connections from the hospital, process the data automatically and pass it through our mock client's product, and return the product results back to the hospital while monitoring all those steps in the system and providing live visualizations for providers and hospitals in our frontend app.
+
+# Tasks Completed
+- [x] #106 Change Status Schema
+- [x] #95 Fix Cypress Testing
+- [x] #89 Fix Frontend so we can see steps progress
+- [x] #113 Update jobs to studies
+- [x] #113 Update jobs to studies
+- [x] #113 Update jobs to studies
+- [x] #113 Update jobs to studies
+- [x] #113 Update jobs to studies
+- [x] #113 Update jobs to studies
+
+# Tasks Leftover
+- [ ] 
+
+## Burndown
+
+
+
+
+# MVP Summary
+Our system is able to accept connections from the hospital, process the data automatically and pass it through our mock client's product, and return the product results back to the hospital while monitoring all those steps in the system and providing live visualizations for providers and hospitals in our frontend app.
 
 The technical improvements include:
-- redesigned database
+- redesigned database (renaming of tables)
 - functional medical data management (PACS) servers
-- dockerized system components
-- redesigned and integrated frontend
+- dockerized system components (PACS, frontend, backend, api)
+- redesigned and integrated frontend (new icons, displays all steps and shows statuses)
 
-## Future Sprint Outlook
 
-Completing this sprint will prepare us to fully focus on the deployment to AWS that initially utilizes the docker network and can be transitioned to Kubernetes in the following sprints.
+# Features added
 
-## Sprint Management
 
-- Points planned: 31 (Zach and Audrey)
-- Points planned: 30 (Ivan and Michal)
+
+# Metrics
+- Points Planned: 61
+- Total points accomplished: 
+- Backend test coverage: 
+- Frontend test coverage: 
+- TrackerApi test coverage: 
+
+
+
+# Problems Faced and Resolutions
+
+
+
+# Main Goals for Sprint 4
+We plan to fully focus on the deployment to AWS that initially utilizes the docker network and can be transitioned to Kubernetes in the following sprints. We also plan on finishing up the database redesign which will consist of heavily modifying the users table and schema
+
+
+
+# Retrospective
+
+## Things that worked:
+
+
+
+## Things that could be improved:
+
+
+
+
+## Plans for improvement:
