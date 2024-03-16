@@ -6,11 +6,15 @@ Dates: 2-24-24  --> 3-9-24
 - [x] #95 Fix Cypress Testing
 - [x] #89 Fix Frontend so we can see steps progress
 - [x] #113 Update jobs to studies
-- [x] #113 Update jobs to studies
-- [x] #113 Update jobs to studies
-- [x] #113 Update jobs to studies
-- [x] #113 Update jobs to studies
-- [x] #113 Update jobs to studies
+- [x] #115 Make hospital table
+- [x] #116 Make provider table
+- [x] #121 Use ENV File for API key
+- [x] #124 Create PACS table
+- [x] #57 Dockerize Example tool
+- [x] #57 Dockerize Example tool
+- [x] #57 Dockerize Example tool
+- [x] #57 Dockerize Example tool
+- [x] #57 Dockerize Example tool
 
 # Tasks Leftover
 - [ ] 
