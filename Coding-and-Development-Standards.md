@@ -67,6 +67,8 @@ Commit message
 
 * Issues must be assigned to a developer
 
+* Issues must have start and end dates if completed
+
 ## **Issue Completion** 
 
 * On Completion of the Issue the developer must close the issue
