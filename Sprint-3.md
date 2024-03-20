@@ -34,7 +34,6 @@ Dates: 2-24-24  --> 3-9-24
 
 ## Burndown
 
-![image](https://github.com/uiowaSEP2024/002_ImagePro/assets/66237799/7cad899c-d771-43f2-a492-ef91445b1d9b)
 
 
 
@@ -56,7 +55,7 @@ The technical improvements include:
 
 # Metrics
 - Points Planned: 61
-- Points Completed: 42
+- Points Completed: 47
 - Total points accomplished: 
 - Backend test coverage: 
 - Frontend test coverage: 
