@@ -54,7 +54,7 @@ The technical improvements include:
 
 
 # Metrics
-- Points Planned: 61
+- Points Planned: 45
 - Points Completed: 47
 - Total points accomplished: 
 - Backend test coverage: 
