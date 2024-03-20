@@ -10,16 +10,18 @@ Dates: 2-24-24  --> 3-9-24
 - [x] #116 Make provider table
 - [x] #121 Use ENV File for API key
 - [x] #124 Create PACS table
+- [x] #125 Create Product table
 - [x] #57 Dockerize Example tool
 - [x] #129 Decrease size of BrainTool Docker image
 - [x] #118 Orthanc Reciever Agent to download stable studies
 - [x] #57 Dockerize Example tool
 - [x] #135 hacky workaround for orthanc receiver agent
+- [x] #114 Update job configurations to study configuration
+- [x] #70 Compatible logging system for example tool
+- [x] #64 Return Results to client via Orthanc
+- [x] #58 Dockerizing Frontend and Backend
 
 # Tasks Leftover
-- [ ] #114 Update job configurations to study configurations
-- [ ] #58 Dockerizing Frontend and Backend
-- [ ] #64 Return Results to client via Orthanc
 - [ ] #127 Update studies table to have new information
 - [ ] #60 Create a docker compose for local development
 - [ ] #77 Dependency Upgrades
@@ -28,7 +30,7 @@ Dates: 2-24-24  --> 3-9-24
 - [ ] #66 Refactor Naming for backend
 - [ ] #117 Homogenize step and event
 - [ ] #126 Update user tables
-- [ ] #70 Compatible logging system for example tool
+
 
 ## Burndown
 
