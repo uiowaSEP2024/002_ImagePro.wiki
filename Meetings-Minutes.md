@@ -1,3 +1,26 @@
+#03-19-24 Working Meeting
+Members: Audrey, Michal, Ivan, Zach
+
+Agenda: 
+- Discuss midterm presentation
+- Continue working on Dockerizing
+
+We began work on our midterm presentation. Still debugging our docker connections. They can communicate but now we are running into CORS errors.
+
+***
+
+
+#03-18-24 Working Meeting
+Members: Audrey, Michal, Ivan ~2.5 hours
+
+Agenda:
+- fix error in step 4
+- work on Dockerizing
+
+We had a community programming/debugging session to work through the bugs we found in step 4 prior to spring break. Ended up having to rewrite some code and managed to fix the bug. Our receiver agent was creating too many studies and never created a deliverables directory which caused the code to error out. Running into an issue with connecting the frontend, backend, and database Docker containers together. This will need to be worked on further.
+
+***
+
 # 03-08-2024 Working Meeting
 Members: Audrey, Zach ~20 mins
 
