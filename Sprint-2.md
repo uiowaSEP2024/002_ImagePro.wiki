@@ -53,7 +53,7 @@ Dates: 2-12-24  --> 2-23-24
 - Total points accomplished: 39
 - Backend test coverage: 96
 - Frontend test coverage: 74
-- TrackerApi test coverage: 74
+- TrackerApi test coverage: 94
 
 
 
