@@ -49,21 +49,17 @@ The technical improvements include:
 - redesigned and integrated frontend (new icons, displays all steps and shows statuses)
 
 
-# Features added
-
-
-
 # Metrics
 - Points Planned: 45
 - Points Completed: 47
-- Total points accomplished: 
-- Backend test coverage: 
-- Frontend test coverage: 
-- TrackerApi test coverage: 
+- Backend test coverage: 96
+- Frontend test coverage: 74
+- TrackerApi test coverage: 94
 
 
 
 # Problems Faced and Resolutions
+- Modifying the schema required major changes to the app and was difficult to do in a modular fashion. We had to design a pattern of changing the schema and app in specific steps where we add tests for new functionality, add the new functionality, modify the app so any obsolete functionality is no longer used, and then finally remove the old functionality and change the database schema again.
 
 
 
@@ -76,11 +72,16 @@ We plan to fully focus on the deployment to AWS that initially utilizes the dock
 
 ## Things that worked:
 
+- Community programming enabled us to debug new code at a high rate. These sessions also served to cross-train members on other parts of the app so that everyone knows what is going on. These were also the times where we got pull requests merged, which went faster thanks to the increased cross training and communication of the team.
 
+- Came up with good processes for tackling complex problems by breaking it down into smaller pieces BEFORE coding and implementing code in a planned fashion.
 
 ## Things that could be improved:
 
+- Some issues created are still pretty large and would be more useful if broken down into smaller parts that could be tackled. Now that we have a better understanding of the project and where its going, this should be easier to do.
 
 
 
 ## Plans for improvement:
+
+- At our planning meeting we will focus on making smaller, more modular issues. These should preferably be 5 points at the most. More time needs to be spent by the team on estimating these issues.
