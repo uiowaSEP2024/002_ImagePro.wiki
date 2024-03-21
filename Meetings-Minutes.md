@@ -1,5 +1,12 @@
-#03-19-24 Working Meeting
-Members: Audrey, Michal, Ivan, Zach
+# 03-20-24 Retro/Sprint Planning
+Members: Audrey, Michal, Ivan, Zach ~30 mins
+
+Notes for sprint 3 retro can be found on sprint 3 wiki. We also planned out points and issues for sprint 4.
+
+***
+
+# 03-19-24 Working Meeting
+Members: Audrey, Michal, Ivan, Zach ~1.5 hours
 
 Agenda: 
 - Discuss midterm presentation
@@ -10,7 +17,7 @@ We began work on our midterm presentation. Still debugging our docker connection
 ***
 
 
-#03-18-24 Working Meeting
+# 03-18-24 Working Meeting
 Members: Audrey, Michal, Ivan ~2.5 hours
 
 Agenda:
