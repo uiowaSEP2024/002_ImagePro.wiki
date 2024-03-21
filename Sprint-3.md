@@ -1,6 +1,5 @@
 Dates: 2-24-24  --> 3-9-24
 
-(wip needs to be updated when we close issues as a team)
 # Tasks Completed
 - [x] #106 Change Status Schema
 - [x] #95 Fix Cypress Testing
