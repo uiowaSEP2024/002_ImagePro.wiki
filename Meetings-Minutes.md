@@ -1,3 +1,18 @@
+# 03-22-24 Scrum 
+Members: Zach, Michal, Audrey ~30 mins
+
+- Progress made on Sphinx autodocs, can we find a way to make it look better and automate creation?
+- chore made to delete old teams docs
+- Michal has done some research on AWS and Kubernetes and which route we should go
+
+TODO:
+- Research more into sphinx autodocs and address the issues noted above (Zach)
+- Get started on remaining db changes (Zach, Audrey)
+- Continue AWS research (Michal)
+
+***
+
+
 # 03-20-24 Retro/Sprint Planning
 Members: Audrey, Michal, Ivan, Zach ~30 mins
 
