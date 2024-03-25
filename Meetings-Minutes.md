@@ -1,3 +1,13 @@
+# 03-25-24
+Members: Ivan, Zach, Audrey ~1 hr
+
+- In depth discussion on next steps for structuring providers and api keys and attributes needed for the PACs table
+- Zach and Audrey are continuing progress on updating the user table
+- Ivan/Michal are finishing up getting the Orthanc docker working within the compose
+- Zach continuing progress on Sphinx autodocs
+
+***
+
 # 03-22-24 Scrum 
 Members: Zach, Michal, Audrey ~30 mins
 
