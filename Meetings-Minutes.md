@@ -1,4 +1,4 @@
-# 03-25-24
+# 03-25-24 Scrum
 Members: Ivan, Zach, Audrey, Michal ~1.5 hr
 
 - In depth discussion on next steps for structuring providers and api keys and attributes needed for the PACs table
@@ -7,7 +7,22 @@ Members: Ivan, Zach, Audrey, Michal ~1.5 hr
 - Zach continuing progress on Sphinx autodocs
 - Michal continuing researching kubernetes and our deployment strategy
 
-We created a diagram during this meeting. See the Diagrams 3-25-24 page in our wiki for notes.
+We created a diagram during this meeting. See the Diagrams 3-25-24 page in our wiki.
+
+General Notes:
+- We will want an admin view that consists of viewing all studies (can choose which hospital we want to view studies for) and viewing all providers and their api_keys.
+
+- We want to remove functionality of being able to generate api_keys on the frontend. Instead when a provider is created we will generate an api_key and hardcode it to that user. Basically we will have 1 profile (provider user account) for each provider. We will seed this. In the real world the provider provides a product but for the scope of our project right now, providers and products are the same thing.
+
+- A provider will still want to view the analytics of studies performed by their product.
+
+- A hospital user will still want to view studies they’ve sent.
+
+- When a user signs up they will have the option to choose hospital or provider. If they choose hospital they will need to select which hospital. 
+
+- A hospital can be associated with multiple pacs. 
+
+- We plan to use EKS and Fargate for deployment. This might change as we look into how to host PACS at static ip addresses.
 
 ***
 
