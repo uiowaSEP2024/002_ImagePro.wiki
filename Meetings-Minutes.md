@@ -1,10 +1,13 @@
 # 03-25-24
-Members: Ivan, Zach, Audrey ~1 hr
+Members: Ivan, Zach, Audrey, Michal ~1.5 hr
 
 - In depth discussion on next steps for structuring providers and api keys and attributes needed for the PACs table
 - Zach and Audrey are continuing progress on updating the user table
-- Ivan/Michal are finishing up getting the Orthanc docker working within the compose
+- Ivan is finishing up getting the Orthanc docker working within the compose
 - Zach continuing progress on Sphinx autodocs
+- Michal continuing researching kubernetes and our deployment strategy
+
+We created a diagram during this meeting. See the Diagrams 3-25-24 page in our wiki for notes.
 
 ***
 
