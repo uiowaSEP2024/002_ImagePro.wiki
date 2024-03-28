@@ -1,3 +1,15 @@
+# 03-27-24 Scrum
+Members: Ivan, Zach, Audrey, Michal ~30mins
+
+- Ivan is working on separating our receiver agent so that we have one docker for listening and another for the study pipeline.
+- Michal is continuing research on our deployment to kubernetes
+- Audrey and Zach created a PR for the user table changes
+- Zach is continuing work on Sphinx autodocs, we are running into a CI testing failure at the moment
+- Audrey is beginning work on removing the api key generation from the provider role
+
+***
+
+
 # 03-25-24 Scrum
 Members: Ivan, Zach, Audrey, Michal ~1.5 hr
 
