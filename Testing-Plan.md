@@ -4,4 +4,17 @@ A significant aspect of our project involves Dockerizing our components. We plan
 As part of our deployment strategy to AWS, accompanied by Docker and Kubernetes, we will thoroughly test our deployment setup. To achieve this, we're planning to implement a CD AWS workflow in GitHub Actions. This workflow will deploy to a staging environment, conduct thorough tests, and subsequently authorize deployment to production.
 
 
+Manual End-to-End Testing and Linting​
+Environment Setup: Use Docker Compose to mimic production.​
+Track all Manual test in our wiki​
+Hedolint - linter for Dockerfiles​
+Multistage Building​
+Add testing stage to the build process​
+Can only proceed with build if the testing stage passes​
+Pumba​
+Can artificially introduce adverse network conditions (packet loss, latency, etc)​
+Test robustness of Docker containers​
+Docker Bench​
+Automated tool for checking Docker containers against security benchmarks
+
 
