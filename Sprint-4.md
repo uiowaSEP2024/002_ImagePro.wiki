@@ -1,7 +1,10 @@
 Dates: 3-18-24  --> 3-29-24
 
 # Tasks Completed
-- [x] 
+- [x] #126 Update user tables
+- [x] #126 Update user tables
+- [x] #126 Update user tables
+
 
 # Tasks Leftover
 - [ ] 
