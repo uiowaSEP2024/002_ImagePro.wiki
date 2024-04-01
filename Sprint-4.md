@@ -2,12 +2,19 @@ Dates: 3-18-24  --> 3-29-24
 
 # Tasks Completed
 - [x] #126 Update user tables
-- [x] #126 Update user tables
-- [x] #126 Update user tables
+- [x] #119 Sphinx Autodocs
+- [x] #149 Remove API Key generation from provider
+- [x] #146 Dockerize orthanc receiver
+
 
 
 # Tasks Leftover
-- [ ] 
+- [ ] #117 Homogenize step and event
+- [ ] #127 Update studies table to have new information
+- [ ] #153 Update sign up
+- [ ] #152 Create admin dashboard
+- [ ] #155 Base Kubernetes Deployment
+- [ ] #157 Docker PreCommit Lint
 
 
 ## Burndown
@@ -24,7 +31,8 @@ The technical improvements include:
 - redesigned database (updated roles in user table from customer, provider to hospital, provider, admin)
 - removal of api key generation from provider to prep it for an admin only functionality
 - Sphinx autodocs to further enhance our application's documentation
-- Improvements with the PACS dockers to get docker compose working
+- Dockerizing our receiver agent
+- Refactoring our receiver agent into two separate entities: listening agent, study pipeline agent
 
 
 # Metrics
