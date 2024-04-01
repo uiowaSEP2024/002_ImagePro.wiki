@@ -59,13 +59,23 @@ We also plan to focus on the deployment to AWS to Kubernetes which will require 
 
 ## Things that worked:
 
-- 
+- We have found a good process for working together on issues and making incremental changes while keeping a working MVP. We have just continued to use this process and it is serving us well
+
+- With a more limited sprint, we did a really good job of setting goals that seemed reachable for this time.
 
 
 ## Things that could be improved:
 
 - After having our testing plan meeting with Curt he suggested we get our frontend coverage to 80%+.
 
+- Make some sort of documentation to track the research that was done that didn't contribute to anything technical, as that progress is not tracked and makes it seem like we didn't do as much work as we did.
+
 ## Plans for improvement:
 
-- 
+- Add more frontend testing
+
+- Document research on wiki or other public tool
+
+## Comments:
+
+We had a shortened amount of time to complete work on this sprint, and Zach was unavailable for a portion of it so despite planning for less work to be done, we still fell a little short of the mark. In the future we might need to communicate more about planning and if we get into a similar situation we should pivot and adjust what we want to get done for the sprint end.
