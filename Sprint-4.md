@@ -5,6 +5,8 @@ Dates: 3-18-24  --> 3-29-24
 - [x] #119 Sphinx Autodocs
 - [x] #149 Remove API Key generation from provider
 - [x] #146 Dockerize orthanc receiver
+- [x] #60 Creating Docker Compose for local development
+- [x] #58 Dockerizing Backend and Frontend
 
 
 
@@ -36,8 +38,8 @@ The technical improvements include:
 
 
 # Metrics
-- Points Planned: 
-- Points Completed: 
+- Points Planned: 35
+- Points Completed: 21
 - Backend test coverage: 97
 - Frontend test coverage: 74
 - TrackerApi test coverage: 94
