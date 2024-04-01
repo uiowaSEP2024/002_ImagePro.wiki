@@ -21,9 +21,7 @@ Dates: 3-18-24  --> 3-29-24
 
 ## Burndown
 
-
-
-
+![image](https://github.com/uiowaSEP2024/002_ImagePro/assets/44876465/41d9cdf7-6a7b-4119-87da-e01c21ca7b99)
 
 
 # MVP Summary
