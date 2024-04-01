@@ -1,3 +1,14 @@
+# 03-29-24 Scrum
+Members: Ivan, Zach, Audrey, Michal ~30mins
+
+- Ivan is continuing work on separating functionality within the receiver agent.
+- Michal is continuing research on our deployment to kubernetes.
+- Audrey created a PR for removal of api key generation and will start looking at implementing an admin dashboard.
+- Zach will start looking at adding dropdowns for selecting a hospital/provider on signup.
+
+***
+
+
 # 03-27-24 Scrum
 Members: Ivan, Zach, Audrey, Michal ~30mins
 
