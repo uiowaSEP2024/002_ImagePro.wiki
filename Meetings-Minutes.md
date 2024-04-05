@@ -2,7 +2,8 @@
 Members: Ivan, Zach, Audrey, Michal ~40mins
 
 - Audrey has a PR up for studies page
-- Michal is working on a study handler in minikube
+- Michal is working on a study handler in minikube and gave a little demo on minikube and kubectl
+- Ivan showed his work so far on separating the agent however we might put it on the backburner until we get deployment working since we have a MVP
 - Zach, Audrey, Ivan plan to meet this weekend to research more kubernetes, specifically ingress
 
 At some point over the weekend we will record our demo and get our mvp polished up.
