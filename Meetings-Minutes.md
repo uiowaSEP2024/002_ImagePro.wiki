@@ -6,7 +6,7 @@ Members: Ivan, Zach, Audrey, Michal ~40mins
 - Ivan showed his work so far on separating the agent however we might put it on the backburner until we get deployment working since we have a MVP
 - Zach, Audrey, Ivan plan to meet this weekend to research more kubernetes, specifically ingress
 
-At some point over the weekend we will record our demo and get our mvp polished up.
+At some point over the weekend we will record our demo and get our mvp polished up. As of right now our priorities are deployment, creating a user manual, increasing frontend test coverage, and updating our seed file to prepare for our demo.
 
 ***
 
