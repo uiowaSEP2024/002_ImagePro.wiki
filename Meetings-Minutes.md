@@ -1,3 +1,36 @@
+# 04-05-24 Scrum
+Members: Ivan, Zach, Audrey, Michal ~40mins
+
+- Audrey has a PR up for studies page
+- Michal is working on a study handler in minikube
+- Zach, Audrey, Ivan plan to meet this weekend to research more kubernetes, specifically ingress
+
+At some point over the weekend we will record our demo and get our mvp polished up.
+
+***
+
+
+# 04-03-24 Scrum
+Members: Zach, Audrey, Michal ~15mins
+
+- Zach made good progress on dropdowns, will have PR up soon
+- Audrey making good progress on studies page
+- Michal continuing development with minikube
+
+***
+
+
+# 04-01-24 Scrum / Retro
+Members: Ivan, Zach, Audrey, Michal ~30mins
+Sprint 4 retro notes are in sprint 4 wiki page
+
+- Audrey is continuing work on updating the studies page
+- Zach is continuing work on creating dropdowns on sign up
+- Ivan is continuing work with separating functionality of our agent
+- Michal is continuing development with minikube
+
+***
+
 # 03-29-24 Scrum
 Members: Ivan, Zach, Audrey, Michal ~30mins
 
