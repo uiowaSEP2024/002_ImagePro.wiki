@@ -40,6 +40,8 @@ Members: Ivan, Zach, Audrey, Michal ~30mins
 - Prepped for our demo this morning
 - Discussed priorities for this week (kube deployment)
 - Audrey, Zach, and Ivan plan to meet up tomorrow to work on applying ingress
+- Audrey has a PR up for updating the seed file
+- Michal has a PR up for updating our dicom classifier
 
 ***
 
