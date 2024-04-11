@@ -1,3 +1,69 @@
+# 04-10-24 Working meeting / Scrum
+Members: Ivan, Zach, Audrey, Michal ~1.5hrs
+
+Agenda: 
+* Work on ingress
+* Get the backend deployment connected to the database persistant volume
+
+What was done:
+- Ivan was able to get the backend communicating with the database and he created an ingress resource for the frontend
+- Zach was troubleshooting storage on his laptop and had to restart his minikube
+- Audrey was able to add ingress to her minikube cluster and can now visit the frontend via the cluster ip
+
+To-do:
+- get the ingress resource working (need to configure dns)
+- connect the frontend to the backend/database
+
+***
+
+
+
+# 04-09-24 Working meeting
+Members: Ivan, Zach, Audrey ~40mins
+
+Agenda: 
+- Work on ingress
+
+What was done:
+- Met briefly to discuss our progress on kube deployments.
+- Ivan was able to get all the yaml files created to spin up our database. 
+- Audrey found more resources for applying ingress controllers and creating ingress resources
+
+This meeting was cut short and we are meeting tomorrow morning
+
+***
+
+
+# 04-08-24 Scrum
+Members: Ivan, Zach, Audrey, Michal ~30mins
+
+- Prepped for our demo this morning
+- Discussed priorities for this week (kube deployment)
+- Audrey, Zach, and Ivan plan to meet up tomorrow to work on applying ingress
+
+***
+
+
+# 04-08-24 Scrum
+Members: Ivan, Zach, Audrey, Michal ~30mins
+
+- Prepped for our demo this morning
+- Discussed priorities for this week (kube deployment)
+
+***
+
+# 04-07-24 Working meeting
+Members: Michal, Audrey, Zach, ~1.5 hours
+
+Agenda:
+- Prep for our demo
+
+What was done:
+- Discovered a bug with our dockerized brainmask tool and spent time debugging that the bash script is not working correctly so we reverted to just running the python file instead of the docker 
+- Recorded our demo to prep for tomorrow's presentation
+
+***
+
 # 04-05-24 Scrum
 Members: Ivan, Zach, Audrey, Michal ~40mins
 
