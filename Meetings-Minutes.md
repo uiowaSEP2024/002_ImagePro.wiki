@@ -1,3 +1,28 @@
+# 04-14-24 Working Meeting
+Members: Ivan, Zach, Audrey, Michal 
+
+Agenda:
+- Each of us create an AWS account with correct permissions
+- Each of us download AWS cli
+- deploy database, backend, frontend (at the minimum)
+- Look into route 53
+- push docker images to a repo (and create gh action for it)
+
+What was done:
+
+***
+
+# 04-11-24 Scrum
+Members: Ivan, Zach, Audrey, Michal ~20mins
+
+- Zach, Audrey, Ivan are stuck on implementing the ingress but verified that the backend, frontend, and database can all communicate
+- We have decided to put ingress on hold for now and focus on deploying what we have to AWS
+- Michal is almost done with getting his deployments working for handling the studies and communicating to the pacs servers
+- Next step is to get what we have working in minikube deployed to EKS on AWS
+
+***
+
+
 # 04-10-24 Working meeting / Scrum
 Members: Ivan, Zach, Audrey, Michal ~1.5hrs
 
