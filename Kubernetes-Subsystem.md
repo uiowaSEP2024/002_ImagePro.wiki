@@ -54,6 +54,7 @@ The permissions are crucial to allow on job to access information about the othe
 4. Build study handler docker image
 
 `cd small_k8s_system`
+
 `cp -r  ../example_data/CAIPIRINHA_SPACE_Neuro_Head_Examples test_data`
 
 `docker build --tag study_handler:v0.1 --label study_handler --file Dockerfile_study_handler .`
