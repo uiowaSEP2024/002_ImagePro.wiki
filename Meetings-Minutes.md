@@ -1,14 +1,20 @@
-# 04-14-24 Working Meeting
-Members: Ivan, Zach, Audrey, Michal 
+# 04-15-24 Working Meeting
+Members: Ivan, Zach, Audrey, Michal ~2hrs
 
 Agenda:
 - Each of us create an AWS account with correct permissions
 - Each of us download AWS cli
-- deploy database, backend, frontend (at the minimum)
-- Look into route 53
-- push docker images to a repo (and create gh action for it)
+- discuss next steps
 
 What was done:
+- Discussion of this weeks work.
+- EKS cli and AWS cli was downloaded and Ivan created new AWS accounts for the team. We will use fargate.
+- Audrey and Michal attempted to figure out how much resources need to be allocated for our kube cluster we want to deploy to aws. Going to test out some default values and try those, can always reallocate.
+
+Next steps:
+- Merge PR once we allocate resources in the manifests.
+- Zach and Ivan will pair on deploying and setting up AWS
+- Audrey and Michal will work on creating manifests for the study listener and study handler, and then refactoring the pvc connection so that it communicates with a PACS, and lastly refactoring the study handler so that it can be parameterized.
 
 ***
 
