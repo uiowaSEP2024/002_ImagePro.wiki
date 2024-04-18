@@ -1,3 +1,22 @@
+# 04-17-24 Working Meeting /Scrum
+Members: Ivan, Zach, Audrey, Michal ~2hrs
+
+Agenda:
+- Ivan and Zach work on AWS
+- Audrey and Michal work on kubernetes
+
+What was done:
+- Ivan and Zach have made really good progress on AWS. They deployed frontend, backend, database as EC2 clusters and are working on deploying our small kube system to EKS. It is a lot of trial and error but they have made good progress working through bugs
+- Michal and Audrey fixed the sonar cloud complaints on the yaml files and merged the open PR. Audrey worked on created a kube deployment and service for PACS and got it working with no errors.
+
+Next steps:
+- Keep working on getting the whole system in EKS.
+- Create kubernetes deployment/service for the receiver agent and listening agent
+- Verify these new kube pods can communicate
+
+***
+
+
 # 04-15-24 Working Meeting
 Members: Ivan, Zach, Audrey, Michal ~2hrs
 
