@@ -13,6 +13,8 @@ User
 - Show what DICOM data looks like
 - Show the result of what our brainmask tool returns
 
+- Lastly describe an entire pipeline from sending data to getting the pdf report
+
 
 Developer
 - Give overview of our technical stack
