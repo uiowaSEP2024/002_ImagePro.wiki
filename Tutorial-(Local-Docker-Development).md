@@ -3,6 +3,7 @@ WIP
 My idea for this wiki page:
 
 User 
+- Give overview of what providers are and what they provide
 - Give overview of our 3 roles and screenshots of each dashboard
 - Give detail about studies page for each role
 - Give detail about special functionalities for a provider user (analytics) and admin user (api keys)
