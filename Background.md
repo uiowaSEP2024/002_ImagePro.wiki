@@ -1,3 +1,5 @@
+!!!! Add diagrams !!!!
+
 # Background
 
 The realm of medical imaging technology, including Magnetic Resonance Imaging (MRI) and Computer Tomography (CT), has witnessed significant advancements due to technological progress. These technologies not only offer high precision in diagnostics but have also become more accessible and cost-effective. Consequently, there's a rising trend in their usage, leading to an increased volume of medical imaging performed annually.
