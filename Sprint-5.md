@@ -26,7 +26,7 @@ The technical improvements include:
 
 # Metrics
 - Points Planned: 31
-- Points Completed: 32
+- Points Completed: 41
 - Backend test coverage: 97
 - Frontend test coverage: 74
 - TrackerApi test coverage: 94
