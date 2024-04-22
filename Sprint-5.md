@@ -19,7 +19,9 @@ Our system is able to accept connections from the hospital, process the data aut
 We also have a completely functional local Dockerized environment
 
 The technical improvements include:
-- 
+- AWS EKS cluster set up with some configurations set. Were able to deploy a piece of our system to EKS successfully
+- Receiver loop and listening agent for studies separated successfully
+
 
 
 # Metrics
@@ -32,7 +34,8 @@ The technical improvements include:
 
 
 # Problems Faced and Resolutions
- - 
+ - AWS is a beast and figuring out how to do things properly took a lot of time. To win it just took a lot of man hours.
+ - Kubernetes and getting our system properly configured was also very difficult with a lot of pieces. Our strategy for this and the AWS problem was to divide in to two teams and conquer. This is a strategy we have been using for a while and worked pretty well, especially since we have good communication and documentation for the other members to crosstrain for our parts and vice versa.
 
 # Main Goals for Sprint 6
 - Get all of our components deployed to EKS on AWS
