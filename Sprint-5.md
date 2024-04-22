@@ -1,12 +1,25 @@
 Dates: 3-29-24  --> 4-19-24
 
 # Tasks Completed
-- [x] 
+- [x] #153 Update sign up
+- [x] #162 Research Kube and AWS (Ivan)
+- [x] #161 Research Kube and AWS (Audrey)
+- [x] #163 Research Kube and AWS (Zach)
+- [x] #167 Update seed.py
+- [x] #169 Update dicom conversion
+- [x] #152 Create Admin Dashboard
+- [x] #148 Remove old docusaurus documentation
+- [x] #177 Deploy frontend to AWS EKS
+
 
 
 
 # Tasks Leftover
-- [ ] 
+- [ ] #173 Deploy subsystem to ECK
+- [ ] #160 Increase frontend test coverage
+- [ ] #174 Kubernetes (PACS, agent, loop)
+- [ ] #175 User/Developer Manual
+- [ ] #176 Public Deployment
 
 
 ## Burndown
