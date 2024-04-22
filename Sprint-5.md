@@ -23,7 +23,7 @@ The technical improvements include:
 
 
 # Metrics
-- Points Planned: 
+- Points Planned: 31
 - Points Completed: 
 - Backend test coverage: 97
 - Frontend test coverage: 74
