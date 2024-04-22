@@ -42,14 +42,18 @@ The technical improvements include:
 
 ## Things that worked:
 
-- 
+- Extended sprint and we took advantage of that. Made fantastic progress with our local minikube environment and our initial deployment to AWS (EKS).
+- Paired programming. We split into two teams (AWS, Kubernetes) and tackled a lot more than we would've if we community programmed.
 
 ## Things that could be improved:
 
-- 
+- We need to optimize Dockers in kubernetes with here files. Our organization of these isn't the best.
+- Lots of trial and error happened this sprint. If we had documentation of what we tried vs didn't try development would go a lot faster.
+- Our user manual. 
 
 ## Plans for improvement:
 
-- 
+- Creating a User/developer manual that explains our entire app
+- Communicate what we've tried to the team. Whether that be in teams or in our codebase.
 
 
