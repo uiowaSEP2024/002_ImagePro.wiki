@@ -1,7 +1,7 @@
-# Welcome to the ImagePro User and Developer Manual
+# Welcome to the ImageInsights User and Developer Manual
 
 ### Purpose of This Manual
-The ImagePro system encompasses numerous components, presenting a substantial challenge, especially for those new to the fields of Medical Imaging and Healthcare development. This manual aims to accelerate the onboarding process for developers by introducing industry standards, design constraints, and regulatory compliance requirements. In doing so, we hope to demystify the various components of our project, facilitating a deeper understanding for all team members and users current and future.
+The ImageInsights system encompasses numerous components, presenting a substantial challenge, especially for those new to the fields of Medical Imaging and Healthcare development. This manual aims to accelerate the onboarding process for developers by introducing industry standards, design constraints, and regulatory compliance requirements. In doing so, we hope to demystify the various components of our project, facilitating a deeper understanding for all team members and users current and future.
 
 ### How to Use This Manual
 
