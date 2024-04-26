@@ -1,3 +1,12 @@
+# 04-22-24 - 04-26-24 Working Meetings
+Members: Ivan, Zach, Audrey, Michal ~10hrs
+
+We spent the whole week working on AWS and Kubernetes. Zach and Ivan have made great progress on the cluster we have in AWS. They are still trying to work through some Fargate issues and might switch courses and not use Fargate due to EFS issues. Audrey and Michal have made great progress on getting the rest of our app (orthanc, study handler, trackerapi) working in minikube. As of 4-26 the whole pipeline seems to be connected and running as we were able to see the study and its events in the database. Next steps for minikube is setting up correct urls so we can actually navgiate via frontend.
+
+This whole week was LOTS of trial and error but a great learning experience for everyone.
+
+***
+
 # 04-17-24 Working Meeting /Scrum
 Members: Ivan, Zach, Audrey, Michal ~2hrs
 
