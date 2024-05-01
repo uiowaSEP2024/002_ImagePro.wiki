@@ -1,3 +1,19 @@
+# 05-01-24 Working Meeting
+Members: Ivan, Zach, Audrey, Michal ~6hrs
+
+We now have everything deployed on AWS and our minikube local environment works with no bugs. We do have a few bugs in our AWS environment. We realized that our frontend is making way too many calls to our backend and it is causing our database to crash. We have attempted to refactor some code to lessen the calls. We can successfully pull data from our Orthanc servers, spin up kube jobs, and view results on the frontend it is just very slow and the database sometimes crashes.
+
+Next steps are fixing the calls to the database and creating the rest of our documentation.
+
+***
+
+# 04-29-24 Working Meeting
+Members: Ivan, Zach, Audrey, Michal ~6hrs
+
+We spent most of the time getting our Orthanc deployed to AWS. We also attempted to create an EC2 instance for the hospital Orthanc but might take a different direction. Our minikube environment is running fully but we just need to work on some minor bugs such as: data not being removed from the internal orthanc. Spent most of the 6 hours today debugging various things but overall made lots of great progress.
+
+***
+
 # 04-22-24 - 04-26-24 Working Meetings
 Members: Ivan, Zach, Audrey, Michal ~12hrs
 
