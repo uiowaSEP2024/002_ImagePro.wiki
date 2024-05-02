@@ -1,12 +1,13 @@
 ## **Code Reviews:** 
-1 review required for sprint 1, will dicuss this further when more code is developed
+1 review required
 
 ***
 
 Tools Used: 
 Pycharm  
 Python version:3.10  
-Node version:20.11.1  
+Node version:20.11.1
+Minikube  
 
 ***
 
