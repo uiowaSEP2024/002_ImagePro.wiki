@@ -32,6 +32,7 @@ Dates: 2-24-24  --> 3-9-24
 
 
 ## Burndown
+<img width="500" alt="Sprint3Burndown" src="https://github.com/uiowaSEP2024/002_ImagePro/assets/57544141/09680e20-a74f-4abf-87f6-f41a9ff36832">
 
 
 
