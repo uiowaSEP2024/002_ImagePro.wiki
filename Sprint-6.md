@@ -17,6 +17,7 @@ Dates: 4-20-24  --> 5-3-24
 
 
 ## Burndown
+![image](https://github.com/uiowaSEP2024/002_ImagePro/assets/44876465/c69ee559-c5a6-4a3e-9523-538257a8924d)
 
 
 
