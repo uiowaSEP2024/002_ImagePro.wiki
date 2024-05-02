@@ -1,4 +1,4 @@
-Welcome to the 002_ImagePro wiki!
+Welcome to the ImageInsights (002_ImagePro) wiki!
 
 **Members:** Michal Brzus, Ivan Johnson, Audrey Powers, Zach Morris
 
@@ -6,4 +6,4 @@ Welcome to the 002_ImagePro wiki!
 
 Stand ups: Monday, Wednesday, Friday 11:00 AM
 
-Open Working meeting: Thursday 5:00 PM
+Open Working meeting: Can be scheduled whenever needed
