@@ -8,6 +8,7 @@ Dates: 4-20-24  --> 5-3-24
 - [x] #173 Deploy system to ECK
 - [x] #182 Study Job Bug
 - [x] #188 Setup persistant storage
+- [x] #189 Expose cluster to internet
 
 
 # Tasks Leftover
