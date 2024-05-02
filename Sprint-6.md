@@ -43,7 +43,7 @@ Many, many, many problems and lots of hours spent debugging them. We had numerou
 # Retrospective
 
 ## Things that worked:
-
+- Pair programming was incredibly beneficial. We split into two teams and powered through AWS and kube. 
 
 
 ## Things that could be improved:
