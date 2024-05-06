@@ -44,4 +44,4 @@ An individual study page will display as follows with icons denoting the status 
 
 # Developer
 
-View our [Quickstart](https://github.com/uiowaSEP2024/002_ImagePro/wiki/Job%E2%80%90Monitoring%E2%80%90App-Quickstart) to setup our application locally using Docker.
+View our [Quickstart](https://github.com/uiowaSEP2024/002_ImagePro/wiki/Job%E2%80%90Monitoring%E2%80%90App-Quickstart) to setup our application locally.
