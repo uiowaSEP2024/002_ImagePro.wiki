@@ -1,4 +1,25 @@
-!!! Need to add more / clarify these !!!
+# AWS EKS high level diagram
+This is a high level diagram of our entire system on AWS EKS.
+
+**External PACS Server:** Serving as a link to hospitals, this component acts as the gateway for incoming medical imaging data.
+
+**Study Pipeline:**
+- **Internal PACS Server:** Facilitates secure communication between hospitals and our system.
+- **Data PVC (Persistent Volume Claim):** Safely stores DICOM data transferred from the PACS.
+- **Listening Agent:** Periodically checks for new data in our internal PACS server
+- **Study Handler:** Initiates the study pipeline process by spawning study jobs.
+- **Product:** Processes the data and creates results to send back to the hospital
+
+**Job Monitoring App:**
+- **Database (PostgreSQL):** 
+- **Backend (Python):** 
+- **Frontend (React):** 
+
+A hospital PACS begins by sending data to our internal PACS. Our listening agent checks for any new data. Once new data is found the study pipeline kicks off and a study job is spawned. Within this job the data is downloaded, received, processed, and returned. Once we hit the processing step a product job is spawned. This product job processes the data and creates readable results to send back to the hospital PACS. All while this is happening a user can log in via the frontend and view the timeline of events for this particular study in real time.
+
+<img width="600" alt="Screenshot 2024-05-06 at 9 54 18 AM" src="https://github.com/uiowaSEP2024/002_ImagePro/assets/57544141/a400d061-0f3d-4a35-a513-c85559b51db6">
+
+***
 
 # ER
 ### original job monitoring app
