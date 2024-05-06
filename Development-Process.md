@@ -2,7 +2,10 @@ This page contains the overview of the work completed in each of the project's s
 
 <details>
 <summary><b>Sprint 1</b></summary>
-# Tasks Completed
+
+# Sprint 1
+
+## Tasks Completed
 - [x] AWS set up #20
 - [x] API research #21
 - [x] Static code analysis tool - Sonar #9
@@ -24,7 +27,7 @@ This page contains the overview of the work completed in each of the project's s
 - [x] Create example Medical Imaging tool #31
 - [x] Deploy job-mon-app locally to create a job #44
 
-# Tasks Leftover
+## Tasks Leftover
 - [ ] Set up AWS accounts and authentication #33
 - [ ] Better project views #37
 - [ ] Adding correct permissions for Amazon CDK #29
@@ -35,22 +38,20 @@ This page contains the overview of the work completed in each of the project's s
 ![image](https://github.com/uiowaSEP2024/002_ImagePro/assets/106177326/69941ca2-b90d-4c4e-b0dc-353b1449ac8f)
 
 
-# MVP Summary
+## MVP Summary
 We successfully set up the old project (the job monitoring app) and are able to run example jobs and track their status.
 
-# Features added
+## Features added
 We spent this sprint learning the job-monitoring-app and getting it working for all of our environments. Because of this no new features were added. We plan to enhance and add new features to the 'Tracker' app in future sprints.
 
-# Metrics
+## Metrics
 - Total points accomplished: 39 out of 53
 - Backend test coverage: 96%
 - CDK infra test coverage: 89%
 - Frontend test coverage: 73%
 - TrackerApi test coverage: 93%
 
-
-
-# Problems Faced and Resolutions
+## Problems Faced and Resolutions
 1. Getting workflows to pass
 * We had multiple instances where our CI workflows would fail. A few problems we faced were due to permissions, out of date versions, and being unable to find files due to incorrect imports. We did pair-programming to fix most of these issues. When we implemented ruff as a pre-commit hook we discovered a failing unit test in a workflow. This was difficult to track down and to try and resolve this issue we ran tests on specific commits to see where the failure originated.
 2. Getting the backend (postgres) running for some of our environments.
@@ -59,15 +60,15 @@ We spent this sprint learning the job-monitoring-app and getting it working for 
 * We could not find a good tool to generate a burn-down chart for our sprint. We currently use excel as a means to create a very simple chart. We are still working on deciding what and how to generate these charts.
 
 
-# Main Goals for Sprint 2
+## Main Goals for Sprint 2
 1. Lower our duplicate code percentage
 2. Finish getting our app deployed on AWS
 3. Create more robust documentation for the backend, especially around postgres
 4. Modify Example Tool to simulate real-world product running in the system
 
-# Retrospective
+## Retrospective
 
-## Things that worked:
+### Things that worked:
 
 - Communication was really effective. Everyone did good at participating at every meeting, coding together, asking questions
   and providing help.
@@ -75,7 +76,7 @@ We spent this sprint learning the job-monitoring-app and getting it working for 
 - Documentation of issues and processes is going well. We have extensive documentation on our processes and information
   on the various components of our app and project. We also have good meeting minutes.
 
-## Things that could be improved:
+### Things that could be improved:
 
 - Need a less generic pull request template. Add more templates for chores. Comment out example text on templates.
 
@@ -90,7 +91,7 @@ We spent this sprint learning the job-monitoring-app and getting it working for 
 - Get everyone's environment configured correctly so that we are all on the same settings and can run our applications
   consistently.
 
-## Plans for improvement:
+### Plans for improvement:
 
 - Sprint start-up meeting to populate backlog and configure our tracking tools to ensure process is moving smoothly.
   Along with that, ensuring that all issues are configured correctly with labels, dates, etc.
@@ -101,10 +102,12 @@ We spent this sprint learning the job-monitoring-app and getting it working for 
 
 <details>
 <summary><b>Sprint 2</b></summary>
+
+# Sprint 2
+
 Dates: 2-12-24  --> 2-23-24
 
-
-# Tasks Completed
+## Tasks Completed
 - [x] #37 Better Project Views
 - [x] #47 Update Templates
 - [x] #48 ER Diagram of old job-mon-app
@@ -123,7 +126,7 @@ Dates: 2-12-24  --> 2-23-24
 - [x] #100 Missing Requirements
 - [x] #110 Failing event datetime test
 
-# Tasks Leftover
+## Tasks Leftover
 - [ ] #63 Extend Example tool to interact with PACS via Pydicom
 - [ ] #65 Refactor naming for frontend
 - [ ] #66 Refactor naming for backend
@@ -140,18 +143,16 @@ Dates: 2-12-24  --> 2-23-24
 ![image](https://github.com/uiowaSEP2024/002_ImagePro/assets/44876465/ebc11929-5802-469a-8bce-c7057793e506)
 
 
-
-
-# MVP Summary
+## MVP Summary
 - Currently our app runs the original job_monitoring_app that is integrated with the orthanc_logger_agent which receives mock jobs and uses to trackerapi to log these into the database and show them on the front end
 
-# Features added
+## Features added
 - Added implementation to orthanc_logger_agent
 - Integration between trackerapi and orthanc_logger_agent
 - Refactoring of job_monitoring_app 
 
 
-# Metrics
+## Metrics
 - Points Planned: 54
 - Total points accomplished: 39
 - Backend test coverage: 96
@@ -160,7 +161,7 @@ Dates: 2-12-24  --> 2-23-24
 
 
 
-# Problems Faced and Resolutions
+## Problems Faced and Resolutions
 
 - Importing the trackerapi module into the orthanc_data_logging module was difficult due to the import structure of the job_monitoring_app and the structure of our project. We resolved this by modifying the import structure and our PYTHONPATH variable.
 
@@ -170,16 +171,16 @@ Dates: 2-12-24  --> 2-23-24
 
 
 
-# Main Goals for Sprint 3
+## Main Goals for Sprint 3
 
 - Make major changes to the database schema to be made my Zach and Audrey
 
 - Implement the receiver agent fully to a minimum viable product
 
 
-# Retrospective
+## Retrospective
 
-## Things that worked:
+### Things that worked:
 
 - Despite having an increase in outside obligations for some team members, we were still able to accomplish a lot this sprint getting new functionality integrated with the old functionality.
 
@@ -192,7 +193,7 @@ Dates: 2-12-24  --> 2-23-24
 - Gained a much deeper understanding of the old code base as we continue to dive into it
 
 
-## Things that could be improved:
+### Things that could be improved:
 
 - We need to make smaller more modular pull requests so that integrating new code into our main branch isn't so much of a hassle. We end up producing a lot less bugs this way and create more code at a faster pace
 
@@ -201,7 +202,7 @@ Dates: 2-12-24  --> 2-23-24
 - Better timeboxing of issues when creating new things to add to our project
 
 
-## Plans for improvement:
+### Plans for improvement:
 
 - Had a meeting about pull requests and understanding best practices for implementing new code (ie make pull requests smaller and modular)
 
@@ -211,9 +212,12 @@ Dates: 2-12-24  --> 2-23-24
 
 <details>
 <summary><b>Sprint 3</b></summary>
+
+# Sprint 3
+
 Dates: 2-24-24  --> 3-9-24
 
-# Tasks Completed
+## Tasks Completed
 - [x] #106 Change Status Schema
 - [x] #95 Fix Cypress Testing
 - [x] #89 Fix Frontend so we can see steps progress
@@ -233,7 +237,7 @@ Dates: 2-24-24  --> 3-9-24
 - [x] #64 Return Results to client via Orthanc
 - [x] #58 Dockerizing Frontend and Backend
 
-# Tasks Leftover
+## Tasks Leftover
 - [ ] #127 Update studies table to have new information
 - [ ] #60 Create a docker compose for local development
 - [ ] #77 Dependency Upgrades
@@ -249,10 +253,7 @@ Dates: 2-24-24  --> 3-9-24
 
 
 
-
-
-
-# MVP Summary
+## MVP Summary
 Our system is able to accept connections from the hospital, process the data automatically and pass it through our mock client's product, and return the product results back to the hospital while monitoring all those steps in the system and providing live visualizations for providers and hospitals in our frontend app.
 
 The technical improvements include:
@@ -262,7 +263,7 @@ The technical improvements include:
 - redesigned and integrated frontend (new icons, displays all steps and shows statuses)
 
 
-# Metrics
+## Metrics
 - Points Planned: 45
 - Points Completed: 47
 - Backend test coverage: 96
@@ -271,32 +272,32 @@ The technical improvements include:
 
 
 
-# Problems Faced and Resolutions
+## Problems Faced and Resolutions
 - Modifying the schema required major changes to the app and was difficult to do in a modular fashion. We had to design a pattern of changing the schema and app in specific steps where we add tests for new functionality, add the new functionality, modify the app so any obsolete functionality is no longer used, and then finally remove the old functionality and change the database schema again.
 - Faced alot of trouble with connecting the dockers to work together in docker compose. Ran into a lot of CORS errors but were able to resolve this by adding the needed urls to the "allow-origins" option.
 
 
 
-# Main Goals for Sprint 4
+## Main Goals for Sprint 4
 We plan to fully focus on the deployment to AWS that initially utilizes the docker network and can be transitioned to Kubernetes in the following sprints. We also plan on finishing up the database redesign which will consist of heavily modifying the users table and schema
 
 
 
-# Retrospective
+## Retrospective
 
-## Things that worked:
+### Things that worked:
 
 - Community programming enabled us to debug new code at a high rate. These sessions also served to cross-train members on other parts of the app so that everyone knows what is going on. These were also the times where we got pull requests merged, which went faster thanks to the increased cross training and communication of the team.
 
 - Came up with good processes for tackling complex problems by breaking it down into smaller pieces BEFORE coding and implementing code in a planned fashion.
 
-## Things that could be improved:
+### Things that could be improved:
 
 - Some issues created are still pretty large and would be more useful if broken down into smaller parts that could be tackled. Now that we have a better understanding of the project and where its going, this should be easier to do.
 
 
 
-## Plans for improvement:
+### Plans for improvement:
 
 - At our planning meeting we will focus on making smaller, more modular issues. These should preferably be 5 points at the most. More time needs to be spent by the team on estimating these issues.
 
@@ -304,9 +305,12 @@ We plan to fully focus on the deployment to AWS that initially utilizes the dock
 
 <details>
 <summary><b>Sprint 4</b></summary>
+
+# Sprint 4
+
 Dates: 3-18-24  --> 3-29-24
 
-# Tasks Completed
+## Tasks Completed
 - [x] #126 Update user tables
 - [x] #119 Sphinx Autodocs
 - [x] #149 Remove API Key generation from provider
@@ -316,7 +320,7 @@ Dates: 3-18-24  --> 3-29-24
 
 
 
-# Tasks Leftover
+## Tasks Leftover
 - [ ] #117 Homogenize step and event
 - [ ] #127 Update studies table to have new information
 - [ ] #153 Update sign up
@@ -330,7 +334,7 @@ Dates: 3-18-24  --> 3-29-24
 ![image](https://github.com/uiowaSEP2024/002_ImagePro/assets/44876465/41d9cdf7-6a7b-4119-87da-e01c21ca7b99)
 
 
-# MVP Summary
+## MVP Summary
 Our system is able to accept connections from the hospital, process the data automatically and pass it through our mock client's product, and return the product results back to the hospital while monitoring all those steps in the system and providing live visualizations for providers and hospitals in our frontend app.
 
 The technical improvements include:
@@ -341,7 +345,7 @@ The technical improvements include:
 - Refactoring our receiver agent into two separate entities: listening agent, study pipeline agent
 
 
-# Metrics
+## Metrics
 - Points Planned: 35
 - Points Completed: 21
 - Backend test coverage: 97
@@ -350,33 +354,33 @@ The technical improvements include:
 
 
 
-# Problems Faced and Resolutions
+## Problems Faced and Resolutions
  - We had a shortened amount of time to complete work on this sprint, and Zach was unavailable for a portion of it so despite planning for less work to be done, we still fell a little short of the mark. In the future we might need to communicate more about planning and if we get into a similar situation we should pivot and adjust what we want to get done for the sprint end.
 
 
 
-# Main Goals for Sprint 5
+## Main Goals for Sprint 5
 We plan to finish up our planned frontend enhancements: an admin dashboard and having dropdowns on sign up to choose a hospital/provider.
 We also plan to focus on the deployment to AWS to Kubernetes which will require more research and practice using minikube.
 
 
 
-# Retrospective
+## Retrospective
 
-## Things that worked:
+### Things that worked:
 
 - We have found a good process for working together on issues and making incremental changes while keeping a working MVP. We have just continued to use this process and it is serving us well
 
 - With a more limited sprint, we did a really good job of setting goals that seemed reachable for this time.
 
 
-## Things that could be improved:
+### Things that could be improved:
 
 - After having our testing plan meeting with Curt he suggested we get our frontend coverage to 80%+.
 
 - Make some sort of documentation to track the research that was done that didn't contribute to anything technical, as that progress is not tracked and makes it seem like we didn't do as much work as we did.
 
-## Plans for improvement:
+### Plans for improvement:
 
 - Add more frontend testing
 
@@ -386,9 +390,12 @@ We also plan to focus on the deployment to AWS to Kubernetes which will require 
 
 <details>
 <summary><b>Sprint 5</b></summary>
+
+# Sprint 5
+
 Dates: 3-29-24  --> 4-19-24
 
-# Tasks Completed
+## Tasks Completed
 - [x] #153 Update sign up
 - [x] #162 Research Kube and AWS (Ivan)
 - [x] #161 Research Kube and AWS (Audrey)
@@ -402,7 +409,7 @@ Dates: 3-29-24  --> 4-19-24
 
 
 
-# Tasks Leftover
+## Tasks Leftover
 - [ ] #173 Deploy subsystem to ECK
 - [ ] #160 Increase frontend test coverage
 - [ ] #174 Kubernetes (PACS, agent, loop)
@@ -415,7 +422,7 @@ Dates: 3-29-24  --> 4-19-24
 
 
 
-# MVP Summary
+## MVP Summary
 Our system is able to accept connections from the hospital, process the data automatically and pass it through our mock client's product, and return the product results back to the hospital while monitoring all those steps in the system and providing live visualizations for providers and hospitals in our frontend app.
 
 We also have a completely functional local Dockerized environment
@@ -426,7 +433,7 @@ The technical improvements include:
 
 
 
-# Metrics
+## Metrics
 - Points Planned: 31
 - Points Completed: 41
 - Backend test coverage: 97
@@ -435,28 +442,28 @@ The technical improvements include:
 
 
 
-# Problems Faced and Resolutions
+## Problems Faced and Resolutions
  - AWS is a beast and figuring out how to do things properly took a lot of time. To win it just took a lot of man hours.
  - Kubernetes and getting our system properly configured was also very difficult with a lot of pieces. Our strategy for this and the AWS problem was to divide in to two teams and conquer. This is a strategy we have been using for a while and worked pretty well, especially since we have good communication and documentation for the other members to crosstrain for our parts and vice versa.
 
-# Main Goals for Sprint 6
+## Main Goals for Sprint 6
 - Get all of our components deployed to EKS on AWS
 
 
-# Retrospective
+## Retrospective
 
-## Things that worked:
+### Things that worked:
 
 - Extended sprint and we took advantage of that. Made fantastic progress with our local minikube environment and our initial deployment to AWS (EKS).
 - Paired programming. We split into two teams (AWS, Kubernetes) and tackled a lot more than we would've if we community programmed.
 
-## Things that could be improved:
+### Things that could be improved:
 
 - We need to optimize Dockers in kubernetes with here files. Our organization of these isn't the best.
 - Lots of trial and error happened this sprint. If we had documentation of what we tried vs didn't try development would go a lot faster.
 - Our user manual. 
 
-## Plans for improvement:
+### Plans for improvement:
 
 - Creating a User/developer manual that explains our entire app
 - Communicate what we've tried to the team. Whether that be in teams or in our codebase.
@@ -465,9 +472,13 @@ The technical improvements include:
 
 <details>
 <summary><b>Sprint 6</b></summary>
+
+
+# Sprint 6
+
 Dates: 4-20-24  --> 5-3-24
 
-# Tasks Completed
+## Tasks Completed
 - [x] #180 Use ImageInsights instead of BotImage
 - [x] #179 Update repo main README
 - [x] #178 Kubernetes (study, trackerapi)
@@ -482,7 +493,7 @@ Dates: 4-20-24  --> 5-3-24
 - [x] #193 Deploy static orthanc for receiving input data
 - [x] #194 Deploy and expose backend
 
-# Tasks Leftover
+## Tasks Leftover
 - [ ] #175 User/Dev Manual
 
 
@@ -493,14 +504,14 @@ Dates: 4-20-24  --> 5-3-24
 
 
 
-# MVP Summary
+## MVP Summary
 Our system is able to accept connections from the hospital PACS, process the data automatically and pass it through our mock client's product, and return the product results back to the hospital while monitoring all those steps in the system and providing live visualizations for providers and hospitals in our frontend app.
 
 This sprint we were able to successfully deploy our entire application on AWS and access/use it online.
 
 
 
-# Metrics
+## Metrics
 - Points Planned: 78
 - Points Completed: 75
 - Backend test coverage: 97
@@ -509,22 +520,22 @@ This sprint we were able to successfully deploy our entire application on AWS an
 
 
 
-# Problems Faced and Resolutions
+## Problems Faced and Resolutions
 Many, many, many problems and lots of hours spent debugging them. We had numerous DNS issues, 401 authorization issues, and other minor bugs. We often got to together as a group and debugged our way through them. The amount of bugs experienced in our kubernetes configurations and AWS EKS set up is too much to go through, but together as a team we grinded through all of them to create a working product.
 
 
-# Retrospective
+## Retrospective
 
 ## Things that worked:
 - Pair programming was incredibly beneficial. We split into two teams and powered through AWS and kube. This sprint was mainly just a whole lot of man hours and elbow grease.
 
 
-## Things that could be improved:
+### Things that could be improved:
 - Ideally there would have been more organization with bug handling and documenting of the process during the implementation, but due to time constraints we struggled with this during sprint 6.
 
 
 
-## Plans for improvement:
+### Plans for improvement:
 - Document as we go, not after
 - Don't wait so long to begin deployment. Deploy early and deploy often, even if its just a small piece of the overall system.
 
