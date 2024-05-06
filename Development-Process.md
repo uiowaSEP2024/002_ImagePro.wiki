@@ -1218,3 +1218,107 @@ TODO:
 - project pitch for class
 
 </details>
+
+Below are miscellaneous notes we used through our development process.
+
+<details>
+<summary><b>Testing Plan</b></summary>
+We'll continue leveraging the comprehensive tests developed for our backend, frontend, and trackerapi directories within the job-monitoring-app. Currently, our testing workflows are set up to execute our test suite automatically with every PR submission. Our testing suite includes frameworks such as pytest, Jest, and Cypress. Our example-tool directory won't undergo testing as it serves as a simulation of our client.
+A significant aspect of our project involves Dockerizing our components. We plan to use Docker compose to set up a test suite that we can run against all of our dockerized components.
+
+As part of our deployment strategy to AWS, accompanied by Docker and Kubernetes, we will thoroughly test our deployment setup. To achieve this, we're planning to implement a CD AWS workflow in GitHub Actions. This workflow will deploy to a staging environment, conduct thorough tests, and subsequently authorize deployment to production.
+
+
+Manual End-to-End Testing and Linting​
+Environment Setup: Use Docker Compose to mimic production.​
+Track all Manual test in our wiki​
+Hedolint - linter for Dockerfiles​
+Multistage Building​
+Add testing stage to the build process​
+Can only proceed with build if the testing stage passes​
+Pumba​
+Can artificially introduce adverse network conditions (packet loss, latency, etc)​
+Test robustness of Docker containers​
+Docker Bench​
+Automated tool for checking Docker containers against security benchmarks
+
+
+</details>
+
+<details>
+<summary><b>Manual Testing Log</b></summary>
+Template Manual Tests
+***
+
+ ### Test Case ID: [Unique Identifier]
+**Title**: [Brief title describing the test case]
+
+**Prerequisites**:
+- [Any prerequisites or setup required before testing]
+
+**Steps**:
+1. [Step 1]
+2. [Step 2]
+3. [Step n]
+
+**Expected Result**:
+- [Describe the expected outcome of the test]
+
+**Actual Result**:
+- (To be filled by the tester)
+
+**Status**:
+- (To be filled by the tester, e.g., Passed, Failed, Blocked)
+
+**Notes**:
+- (Additional observations, issues encountered, or steps to replicate a problem)
+
+***
+
+ ### Test Case ID: 01
+**Title**: Dockerized Orthanc Works 
+
+**Prerequisites**:
+- Ensure Docker is installed
+
+**Steps**:
+1. Run `create_and_run_orthanc_docker.sh`
+2. Select Internal Orthanc when prompted
+
+**Expected Result**:
+- Orthanc is port forwarded to localhost:8026
+- Orthanc can communicate with Example hospital orthanc 
+
+**Actual Result**:
+- Orthanc is port forwarded to localhost:8026
+- Orthanc can communicate with Example hospital orthanc 
+
+**Status**:
+- Passing 
+
+***
+
+ ### Test Case ID: 02
+**Title**: Dockerized Example tool Works
+
+**Prerequisites**:
+- Ensure Docker is installed
+
+**Steps**:
+1. Run `build_brain_mask_tool_docker.sh`
+2. Run `example_run_brain_mask_tool_docker.sh`
+
+**Expected Result**:
+- Docker image is built after step 1
+- Docker Container is run successfully and then destroyed after running  
+
+**Actual Result**:
+- Docker image is built after step 1
+- Docker Container is run successfully and then destroyed after running  
+
+**Status**:
+- Passing 
+
+***
+
+</details>
