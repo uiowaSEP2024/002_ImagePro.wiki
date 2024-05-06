@@ -14,15 +14,7 @@ To get the most out of this manual, we recommend the following approach:
 
 ### Quick Links
 
-- **[Contribution Standards](#)**: Before contributing, please review our standards to ensure consistency and quality in our codebase.
-- **[Code README.md Files](#)**: For specific module insights and setup instructions, refer to the README.md files located within each code directory. ### _**TODO ADD LINKS WITH **_
-- **[API Documentation](#)**: Comprehensive API documentation to aid in your development tasks. ### _**TODO ADD HOST SPHINX?**_
+- **[Contribution Standards](https://github.com/uiowaSEP2024/002_ImagePro/wiki/Coding-and-Development-Standards)**: Before contributing, please review our standards to ensure consistency and quality in our codebase.
 
-### Need Help?
 
-Should you have any questions or require further clarification as you navigate through this manual or the codebase, do not hesitate to reach out to our support team or consult the FAQ section.
 
----
-
-**Contact Development Team**: [iejohnson@uiowa.edu](mailto:iejohnson@uiowa.edu)  
-**FAQs**: [Frequently Asked Questions](#) ### _**TODO ADD FAQ PAGE**_
