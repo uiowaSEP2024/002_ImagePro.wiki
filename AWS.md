@@ -84,6 +84,7 @@ Through Amazon Certificate Manager, we were able to get an ssl certificate for o
 <img width="883" alt="Screenshot 2024-05-06 at 11 50 02 AM" src="https://github.com/uiowaSEP2024/002_ImagePro/assets/66237799/fb8eea9c-24e0-423a-a5e1-6d7d1b299dba">
 
 
-<img width="869" alt="Screenshot 2024-05-06 at 11 51 02 AM" src="https://github.com/uiowaSEP2024/002_ImagePro/assets/66237799/8fe97606-56cc-48cd-8030-6391d00c433a">
+<img width="924" alt="Screenshot 2024-05-06 at 11 54 32 AM" src="https://github.com/uiowaSEP2024/002_ImagePro/assets/66237799/226b0f3b-451b-4614-b3b4-446fdee75bc2">
+
 
 
