@@ -63,10 +63,19 @@ By creating this example product, we've laid the groundwork for simulating the i
 
 ## PACS communication
 
+Our application leverages a robust **PACS** infrastructure, which stands for Picture Archiving and Communication System. This innovative system has transformed the landscape of medical imaging management, offering healthcare providers a streamlined approach to storing and accessing medical images alongside patient data.
 
+PACS centralizes the storage of medical images generated from various imaging modalities, including X-ray, MRI, CT scans, and ultrasound, within a unified digital repository. This consolidation enables healthcare professionals to remotely access patient images and associated reports from different locations within a healthcare facility or external sites via secure networks. The result is heightened collaboration among healthcare teams, optimized workflow efficiency, and expedited diagnosis and treatment planning, ultimately culminating in enhanced patient care.
 
 <details>
 <summary><b>PACS system</b></summary>
+
 ![image](https://github.com/uiowaSEP2024/002_ImagePro/assets/44876465/645da8b9-8926-4b47-839b-f95e0b1e02e0)
+
+In the development of our system we create a Simulated Hospital and Internal Orthanc - internal PACS system to communicate with the hospital. This directly translates to the real-world scenario of hospitals sending data and receiving results.
+
+### Implementation
+
+**Orthanc**: As an open-source, lightweight, and highly adaptable DICOM server solution, Orthanc serves as a pivotal facilitator for medical imaging data management. It furnishes a framework for the storage, retrieval, and distribution of medical images in compliance with the DICOM standard. Renowned for its reliability, scalability, and ease of integration with various medical imaging devices and healthcare information systems, Orthanc presents a versatile solution adaptable to the unique requirements of diverse healthcare environments. 
 
 </details>
