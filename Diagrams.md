@@ -11,9 +11,9 @@ This is a high level diagram of our entire system on AWS EKS.
 - **Product:** Processes the data and creates results to send back to the hospital
 
 **Job Monitoring App:**
-- **Database (PostgreSQL):** 
-- **Backend (Python):** 
-- **Frontend (React):** 
+- **Database (PostgreSQL)** 
+- **Backend (Python)** 
+- **Frontend (React)** 
 
 A hospital PACS begins by sending data to our internal PACS. Our listening agent checks for any new data. Once new data is found the study pipeline kicks off and a study job is spawned. Within this job the data is downloaded, received, processed, and returned. Once we hit the processing step a product job is spawned. This product job processes the data and creates readable results to send back to the hospital PACS. All while this is happening a user can log in via the frontend and view the timeline of events for this particular study in real time.
 
