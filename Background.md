@@ -1,5 +1,3 @@
-!!!! Add diagrams !!!!
-
 # Background
 
 The realm of medical imaging technology, including Magnetic Resonance Imaging (MRI) and Computer Tomography (CT), has witnessed significant advancements due to technological progress. These technologies not only offer high precision in diagnostics but have also become more accessible and cost-effective. Consequently, there's a rising trend in their usage, leading to an increased volume of medical imaging performed annually.
@@ -22,7 +20,9 @@ A common practice in the industry is the distribution and deployment of medical 
 
 ## Data Flow
 
-Medical images are typically stored in Picture Archiving and Communication Systems (PACS). Communication with PACS systems is generally restricted to other PACS systems. To integrate with this setup, our system includes an internal PACS server capable of interfacing with the hospital's PACS. Upon receiving data, our system triggers the execution of the relevant Docker container. The processed data is then sent back to the hospital's PACS system.
+Medical images are typically stored in Picture Archiving and Communication Systems (PACS). Communication with PACS systems is generally restricted to other PACS systems. To integrate with this setup, our system includes an internal PACS server capable of interfacing with the hospital's PACS. Upon receiving data, our system triggers the execution of the relevant Docker container (the "Product"). The processed data is then sent back to the hospital's PACS system.
+<img width="400" alt="Screenshot 2024-05-06 at 9 54 34 AM" src="https://github.com/uiowaSEP2024/002_ImagePro/assets/57544141/c98a403b-14d4-4605-95d1-3205de325e0b">
+
 
 ## Performance and Scaling
 
@@ -36,4 +36,4 @@ During processing, it's essential to track various metrics like the number of jo
 
 ## User Interface
 
-We will provide a web-based user interface for our clients and their customers, enabling them to monitor job statuses and access analytics such as job volumes. This interface, coupled with our backend system, facilitates automated billing and provides insights into cost metrics and resource usage.
+We will provide a web-based user interface for our clients and their customers, enabling them to monitor job statuses and access analytics such as job volumes. This interface, coupled with our backend system, provides insights into cost metrics and resource usage.
