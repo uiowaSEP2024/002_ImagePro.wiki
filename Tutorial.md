@@ -1,4 +1,4 @@
-## User Functionality
+# User Functionality
 
 Our application caters to three distinct types of users, each with their own set of functionalities:
 
