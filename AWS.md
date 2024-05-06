@@ -65,4 +65,25 @@ In order to enable AWS services to perform many of the functions we need, we nee
 
 <img width="887" alt="Screenshot 2024-05-06 at 11 39 48 AM" src="https://github.com/uiowaSEP2024/002_ImagePro/assets/66237799/c403f5e4-0345-4a43-9f28-1c8819db423d">
 
+## Container Storage
+Our Docker containers that our pods run are stored on AWS Elastic Container Registry. When pods are created in your cluster, the initial step involves pulling the proper image from ECR. This image needs to be defined in the pods yaml file, and the proper permissions for pulling from ECR must be given to the cluster through roles and policies.
+
+<img width="898" alt="Screenshot 2024-05-06 at 11 43 20 AM" src="https://github.com/uiowaSEP2024/002_ImagePro/assets/66237799/25e72773-124a-4c9c-8f86-276290750efe">
+
+## DNS and Certificates
+For our network configuration and getting a website name for our services, we needed to register a domain and create a hosted zone through Amazon Route 53. Once we register a domain, the hosted zone and records we create in the hosted zone provide configurations for routing traffic for our domain.
+
+<img width="873" alt="Screenshot 2024-05-06 at 11 46 06 AM" src="https://github.com/uiowaSEP2024/002_ImagePro/assets/66237799/9f95257a-22da-48c8-aee9-30e02fb6a728">
+
+
+<img width="560" alt="Screenshot 2024-05-06 at 11 48 15 AM" src="https://github.com/uiowaSEP2024/002_ImagePro/assets/66237799/ae8d4ea2-8b85-4607-b65d-aafd2dea3801">
+
+
+Through Amazon Certificate Manager, we were able to get an ssl certificate for our domain and attach this to our load balancers to enable https traffic on our website.
+
+<img width="883" alt="Screenshot 2024-05-06 at 11 50 02 AM" src="https://github.com/uiowaSEP2024/002_ImagePro/assets/66237799/fb8eea9c-24e0-423a-a5e1-6d7d1b299dba">
+
+
+<img width="869" alt="Screenshot 2024-05-06 at 11 51 02 AM" src="https://github.com/uiowaSEP2024/002_ImagePro/assets/66237799/8fe97606-56cc-48cd-8030-6391d00c433a">
+
 
