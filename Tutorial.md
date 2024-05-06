@@ -40,5 +40,8 @@ An individual study page will display as follows with icons denoting the status 
 
 <img width="450" alt="Ind Study Page Preview" src="https://github.com/uiowaSEP2024/002_ImagePro/assets/57544141/310d9c21-3e28-41a8-b718-6e9a0806ae47">
 
+***
+
 # Developer
 
+View our [Quickstart](https://github.com/uiowaSEP2024/002_ImagePro/wiki/Job%E2%80%90Monitoring%E2%80%90App-Quickstart) to setup our application locally using Docker.
