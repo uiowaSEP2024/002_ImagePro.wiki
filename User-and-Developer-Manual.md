@@ -10,7 +10,7 @@ To get the most out of this manual, we recommend the following approach:
 - **Start with the [Overview](https://github.com/uiowaSEP2024/002_ImagePro/wiki/Background)**: Familiarize yourself with the high-level architecture and flow of data within the ImageInsights system. This will help you understand how various components interact.
 - **Deep Dive into [Technical Specifications](https://github.com/uiowaSEP2024/002_ImagePro/wiki/Technical-Specifications)**: Understand the technicalities of key system components like DICOM, PACS, and our data processing protocols.
 - **Explore [Diagrams and Flowcharts](https://github.com/uiowaSEP2024/002_ImagePro/wiki/Diagrams)**: Visual aids are integrated throughout the manual to help you visualize complex processes and system interactions.
-- **Go in depth with a [walkthrough](https://github.com/uiowaSEP2024/002_ImagePro/wiki/Tutorial)) of our application**
+- **Go in depth with a [walkthrough](https://github.com/uiowaSEP2024/002_ImagePro/wiki/Tutorial) of our application**
 
 ### Quick Links
 
